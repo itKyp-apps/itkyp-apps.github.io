@@ -53,7 +53,7 @@
   a { color: var(--accent); }
   /* Langue : le français ou l'anglais, selon <html lang> */
   html[lang="fr"] .en, html[lang="en"] .fr { display: none !important; }
-  .large { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  .large { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
   header { border-bottom: 1px solid var(--ligne); }
   header .large { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; }
   .nom { font-family: Oswald, sans-serif; font-size: 22px; font-weight: 600; letter-spacing: 1px; color: var(--texte); text-decoration: none; }
@@ -91,6 +91,8 @@
   .btn:hover svg { transform: translateY(2px); }
   .btn:active { transform: translateY(0); box-shadow: 0 2px 6px var(--lueur); }
   .btn:focus-visible, .plus:focus-visible, .theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .btn.second { background: var(--case); color: var(--texte); padding: 0 14px; white-space: nowrap; }
+  .btn.second:hover { box-shadow: none; filter: none; }
   .plus { width: 40px; border: 1px solid var(--ligne); background: transparent; color: var(--doux); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .18s, color .18s; }
   .plus:hover { background: var(--case); color: var(--texte); }
   .plus svg { transition: transform .22s ease; }
@@ -111,9 +113,14 @@
   .points { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   .points > span { font-size: 12.5px; padding: 4px 10px; border-radius: 999px; background: var(--case); color: var(--doux); }
   .points a { text-decoration: none; }
-  .nouveautes { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--case); }
+  .nouveautes { margin-top: 16px; padding: 0 14px; border-radius: 12px; background: var(--case); }
   .nouveautes[hidden] { display: none; }
-  .nouveautes h3 { margin: 0 0 6px; font-size: 14px; color: var(--texte); }
+  .nouveautes summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; }
+  .nouveautes summary::-webkit-details-marker { display: none; }
+  .nouveautes summary svg { flex: none; color: var(--doux); transition: transform .22s ease; }
+  .nouveautes[open] summary svg { transform: rotate(180deg); }
+  .nouveautes[open] { padding-bottom: 12px; }
+  .nouveautes h3 { margin: 0; font-size: 14px; color: var(--texte); }
   .nouveautes ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--doux); }
   .nouveautes li { margin: 3px 0; }
   .liens { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 14px; align-items: center; }
@@ -180,6 +187,8 @@
     .infos { flex: 1 1 calc(100% - 64px); }
     .actions { width: 100%; }
     .boutons .btn { flex: 1; }
+    .boutons { flex-wrap: wrap; }
+    .boutons .btn.second { order: 3; flex-basis: 100%; }
   }
 
 </style>
@@ -219,6 +228,7 @@
     <div class="actions">
       <div class="boutons">
         <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvlauncher-1.2.1/TVLauncher.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
+        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-tv"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
         <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvlauncher" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       </div>
       <span class="compteur" data-app="tvlauncher"></span>
@@ -275,11 +285,11 @@
         <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
         <span><a href="#tvmate"><span class="fr">Copilote TVMate sur téléphone</span><span class="en">TVMate phone copilot</span></a></span>
       </div>
-    <div class="nouveautes" data-app="tvlauncher" hidden>
-      <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+    <details class="nouveautes" data-app="tvlauncher" hidden>
+      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <ul class="fr"></ul><ul class="en"></ul>
-    </div>
-    <div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec la version Lite</span><span class="en">Compare with the Lite version</span></a><a href="#installer" data-ouvre="installer" data-onglet="ong-tv"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+    </details>
+    <div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec la version Lite</span><span class="en">Compare with the Lite version</span></a></div>
   </div></div></div>
 </article>
 <article class="carte" id="tvlauncherlite" data-app="tvllite">
@@ -293,6 +303,7 @@
     <div class="actions">
       <div class="boutons">
         <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvllite-1.0.1/TVLauncherLite.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
+        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ll"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
         <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvlauncherlite" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       </div>
       <span class="compteur" data-app="tvllite"></span>
@@ -334,11 +345,11 @@
         <span><span class="fr">Télécommande, clavier ou manette</span><span class="en">Remote, keyboard or gamepad</span></span>
         <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
       </div>
-    <div class="nouveautes" data-app="tvllite" hidden>
-      <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+    <details class="nouveautes" data-app="tvllite" hidden>
+      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <ul class="fr"></ul><ul class="en"></ul>
-    </div>
-    <div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec TV Launcher</span><span class="en">Compare with TV Launcher</span></a><a href="#installer" data-ouvre="installer" data-onglet="ong-ll"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+    </details>
+    <div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec TV Launcher</span><span class="en">Compare with TV Launcher</span></a></div>
   </div></div></div>
 </article>
 <article class="carte" id="tvmate" data-app="tvmate">
@@ -352,6 +363,7 @@
     <div class="actions">
       <div class="boutons">
         <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvmate-1.0.4/TVMate.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
+        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-tm"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
         <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvmate" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       </div>
       <span class="compteur" data-app="tvmate"></span>
@@ -394,11 +406,10 @@
         <span><span class="fr">Thème clair ou sombre</span><span class="en">Light or dark theme</span></span>
         <span><span class="fr">Sans publicité</span><span class="en">No ads</span></span>
       </div>
-    <div class="nouveautes" data-app="tvmate" hidden>
-      <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+    <details class="nouveautes" data-app="tvmate" hidden>
+      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <ul class="fr"></ul><ul class="en"></ul>
-    </div>
-    <div class="liens"><a href="#installer" data-ouvre="installer" data-onglet="ong-tm"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+    </details>
   </div></div></div>
 </article>
 <article class="carte" id="tvstation" data-app="tvstation">
@@ -412,6 +423,7 @@
     <div class="actions">
       <div class="boutons">
         <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvstation-1.0.0/TVStation.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
+        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ts"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
         <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvstation" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       </div>
       <span class="compteur" data-app="tvstation"></span>
@@ -460,11 +472,10 @@
         <span><span class="fr">Radios</span><span class="en">Radio</span></span>
         <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
       </div>
-    <div class="nouveautes" data-app="tvstation" hidden>
-      <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+    <details class="nouveautes" data-app="tvstation" hidden>
+      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <ul class="fr"></ul><ul class="en"></ul>
-    </div>
-    <div class="liens"><a href="#installer" data-ouvre="installer" data-onglet="ong-ts"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+    </details>
   </div></div></div>
 </article>
 <article class="carte" id="autokit" data-app="autokit">
@@ -478,6 +489,7 @@
     <div class="actions">
       <div class="boutons">
         <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/autokit-2.0.0/AutoKit.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
+        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ak"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
         <button class="plus" type="button" aria-expanded="false" aria-controls="detail-autokit" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
       </div>
       <span class="compteur" data-app="autokit"></span>
@@ -503,7 +515,7 @@
         <figcaption><span class="fr"><strong>Bornes.</strong> Les bornes de recharge autour de vous, d'après la base nationale : puissance, prises, points libres quand l'opérateur les publie.</span><span class="en"><strong>Chargers.</strong> Charging stations around you, from the French national database: power, plugs, free points when the operator publishes them.</span></figcaption></figure>
       <figure><img src="images/autokit-stations.jpg" width="1280" height="720" loading="lazy" alt="Écran Stations d'AutoKit : prix du SP98 autour de vous, du moins cher au plus cher, adresses floutées">
         <figcaption><span class="fr"><strong>Stations.</strong> Les prix des carburants autour de vous, du moins cher au plus cher, avec l'écart de prix et l'itinéraire d'un appui.</span><span class="en"><strong>Fuel stations.</strong> Fuel prices around you, cheapest first, with the price gap and directions in one tap.</span></figcaption></figure>
-      <figure><img src="images/autokit-stationnement.jpg" width="1280" height="720" loading="lazy" alt="Écran Stationnement d'AutoKit : position de la voiture et minuteur">
+      <figure><img src="images/autokit-stationnement.jpg" width="1280" height="720" loading="lazy" alt="Écran Stationnement d'AutoKit : plan avec la position de la voiture, adresse, itinéraire à pied et minuteur">
         <figcaption><span class="fr"><strong>Stationnement.</strong> La position de la voiture se note seule à l'arrêt, et le minuteur prévient avant la fin du stationnement payé.</span><span class="en"><strong>Parking.</strong> The car's position is saved by itself when you stop, and the timer warns you before paid parking ends.</span></figcaption></figure>
       <figure><img src="images/autokit-clavier.jpg" width="1280" height="720" loading="lazy" alt="Clavier AutoKit AZERTY sous la barre d'adresse du navigateur">
         <figcaption><span class="fr"><strong>Clavier.</strong> Un clavier AutoKit, AZERTY ou QWERTY, au choix à la place de celui du téléphone.</span><span class="en"><strong>Keyboard.</strong> An AutoKit keyboard, AZERTY or QWERTY, to use instead of the phone's.</span></figcaption></figure>
@@ -527,11 +539,10 @@
         <span>Dashcam</span>
         <span><span class="fr">TV et radios</span><span class="en">TV and radio</span></span>
       </div>
-    <div class="nouveautes" data-app="autokit" hidden>
-      <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+    <details class="nouveautes" data-app="autokit" hidden>
+      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
       <ul class="fr"></ul><ul class="en"></ul>
-    </div>
-    <div class="liens"><a href="#installer" data-ouvre="installer" data-onglet="ong-ak"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+    </details>
   </div></div></div>
 </article>
   </div>
