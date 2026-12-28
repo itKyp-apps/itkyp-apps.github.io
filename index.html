@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TV Launcher · accueil Google TV sans publicité</title>
-<meta name="description" content="TV Launcher : un launcher (lanceur) alternatif pour Google TV et Chromecast, sans publicité. Accueil, bibliothèque de films et séries, explorateur de fichiers, lecteur vidéo. Gratuit.">
+<title>Applis Android Auto et Google TV · itKyp</title>
+<meta name="description" content="Des applis Android gratuites et sans publicité pour Google TV, Android Auto et téléphone : AutoKit, TV Launcher, TV Launcher Lite, TVMate et TV Station.">
 <link rel="canonical" href="https://itkyp-apps.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Applis Android">
 <meta property="og:url" content="https://itkyp-apps.github.io/">
-<meta property="og:title" content="TV Launcher · accueil Google TV sans publicité">
-<meta property="og:description" content="TV Launcher : un launcher (lanceur) alternatif pour Google TV et Chromecast, sans publicité. Accueil, bibliothèque de films et séries, explorateur de fichiers, lecteur vidéo. Gratuit.">
-<meta property="og:image" content="https://itkyp-apps.github.io/images/tvlauncher/accueil.jpg">
+<meta property="og:title" content="Applis Android Auto et Google TV · itKyp">
+<meta property="og:description" content="Des applis Android gratuites et sans publicité pour Google TV, Android Auto et téléphone : AutoKit, TV Launcher, TV Launcher Lite, TVMate et TV Station.">
+<meta property="og:image" content="https://itkyp-apps.github.io/images/autokit-telephone.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TV Launcher","applicationCategory":"UtilitiesApplication","operatingSystem":"Android TV, Google TV","description":"TV Launcher: an ad-free alternative launcher for Google TV and Chromecast. Home screen, film and series library, file explorer and video player. Free.","image":"https://itkyp-apps.github.io/images/tvlauncher/accueil.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "itKyp", "url": "https://itkyp-apps.github.io/", "inLanguage": ["fr", "en"]}, {"@type": "SoftwareApplication", "name": "AutoKit", "url": "https://itkyp-apps.github.io/#autokit", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 15+, Android Auto", "description": "Un accueil à tuiles pour Android Auto, à utiliser à l'arrêt : navigateur, prix des carburants et bornes de recharge en France, Spritmonitor, stationnement, dashcam, fichiers, TV et radios.", "image": "https://itkyp-apps.github.io/images/autokit-jour.jpg", "inLanguage": ["fr", "en"], "author": {"@type": "Organization", "name": "itKyp", "url": "https://itkyp-apps.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "SoftwareApplication", "name": "TV Launcher", "url": "https://itkyp-apps.github.io/#tvlauncher", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android TV, Google TV", "description": "Un launcher (lanceur) alternatif pour Google TV et Chromecast, sans publicité : accueil, bibliothèque de films et séries, explorateur de fichiers et lecteur vidéo.", "image": "https://itkyp-apps.github.io/images/tvlauncher/accueil.jpg", "inLanguage": ["fr", "en"], "author": {"@type": "Organization", "name": "itKyp", "url": "https://itkyp-apps.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "SoftwareApplication", "name": "TV Launcher Lite", "url": "https://itkyp-apps.github.io/#tvlauncherlite", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android TV, Google TV", "description": "L'accueil de TV Launcher seul, pour Google TV et Chromecast, sans publicité et sans accès à Internet.", "image": "https://itkyp-apps.github.io/images/tvlauncherlite/accueil-barre.jpg", "inLanguage": ["fr", "en"], "author": {"@type": "Organization", "name": "itKyp", "url": "https://itkyp-apps.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "SoftwareApplication", "name": "TVMate", "url": "https://itkyp-apps.github.io/#tvmate", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android 8+", "description": "Le copilote de TV Launcher sur téléphone : pochettes, fanarts et fiches de vos films et séries, et réglages de TV Launcher à distance.", "image": "https://itkyp-apps.github.io/images/tvmate-liste.jpg", "inLanguage": ["fr", "en"], "author": {"@type": "Organization", "name": "itKyp", "url": "https://itkyp-apps.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}, {"@type": "SoftwareApplication", "name": "TV Station", "url": "https://itkyp-apps.github.io/#tvstation", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android TV, Google TV", "description": "Les chaînes et les radios gratuites d'Internet sur Google TV et Chromecast, avec vos propres listes M3U, sans compte.", "image": "https://itkyp-apps.github.io/images/tvstation/accueil-rangees.jpg", "inLanguage": ["fr", "en"], "author": {"@type": "Organization", "name": "itKyp", "url": "https://itkyp-apps.github.io/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}]}
 </script>
 <link rel="icon" href="images/favicon.png">
 <meta name="color-scheme" content="light dark">
@@ -23,174 +23,609 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  /* Thème : clair par défaut ; sombre d'après le système, ou choisi d'un clic sur le bouton soleil / lune. */
   :root {
-    --fond: #F6F7F9; --carte: #FFFFFF; --case: #ECEFF4; --ligne: rgba(24,30,42,.12);
-    --texte: #171C26; --doux: #465064; --gris: #66718A;
-    --accent: #1D56D6; --bouton: #2563EB; --sur-bouton: #FFFFFF; --oui: #1B8A4B;
-    --ombre: 0 1px 2px rgba(24,30,42,.06), 0 6px 18px rgba(24,30,42,.06);
-    --lueur: rgba(37,99,235,.38);
+    --fond: #F4F6FA;
+    --fond-glass: rgba(244, 246, 250, 0.82);
+    --carte: #FFFFFF;
+    --case: #EEF1F6;
+    --ligne: rgba(20, 27, 45, 0.09);
+    --texte: #121826;
+    --doux: #475267;
+    --gris: #6B758C;
+    --accent: #1D56D6;
+    --bouton: #2563EB;
+    --sur-bouton: #FFFFFF;
+    --oui: #15803D;
+    --oui-fond: rgba(21, 128, 61, 0.1);
+    --non: #6B758C;
+    --badge-fond: rgba(37, 99, 235, 0.1);
+    --ombre: 0 2px 6px rgba(18, 24, 38, 0.04), 0 12px 32px rgba(18, 24, 38, 0.06);
+    --lueur: rgba(37, 99, 235, 0.32);
+    --rayon: 22px;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --fond: #0D1118; --carte: #151B25; --case: #1E2532; --ligne: rgba(255,255,255,.09);
-      --texte: #F2F4F8; --doux: #B7BECB; --gris: #8A93A6;
-      --accent: #8AB4FF; --bouton: #5B9BFF; --sur-bouton: #07142F; --oui: #8FD9A0;
-      --ombre: none; --lueur: rgba(91,155,255,.4);
+      --fond: #0A0E17;
+      --fond-glass: rgba(10, 14, 23, 0.82);
+      --carte: #121826;
+      --case: #1A2234;
+      --ligne: rgba(255, 255, 255, 0.08);
+      --texte: #F3F5FA;
+      --doux: #B3BDCE;
+      --gris: #7E89A2;
+      --accent: #7EB0FF;
+      --bouton: #5B9BFF;
+      --sur-bouton: #06132E;
+      --oui: #4ADE80;
+      --oui-fond: rgba(74, 222, 128, 0.12);
+      --non: #7E89A2;
+      --badge-fond: rgba(91, 155, 255, 0.14);
+      --ombre: 0 10px 30px rgba(0, 0, 0, 0.35);
+      --lueur: rgba(91, 155, 255, 0.38);
     }
   }
   :root[data-theme="dark"] {
-    --fond: #0D1118; --carte: #151B25; --case: #1E2532; --ligne: rgba(255,255,255,.09);
-    --texte: #F2F4F8; --doux: #B7BECB; --gris: #8A93A6;
-    --accent: #8AB4FF; --bouton: #5B9BFF; --sur-bouton: #07142F; --oui: #8FD9A0;
-    --ombre: none; --lueur: rgba(91,155,255,.4);
+    --fond: #0A0E17;
+    --fond-glass: rgba(10, 14, 23, 0.82);
+    --carte: #121826;
+    --case: #1A2234;
+    --ligne: rgba(255, 255, 255, 0.08);
+    --texte: #F3F5FA;
+    --doux: #B3BDCE;
+    --gris: #7E89A2;
+    --accent: #7EB0FF;
+    --bouton: #5B9BFF;
+    --sur-bouton: #06132E;
+    --oui: #4ADE80;
+    --oui-fond: rgba(74, 222, 128, 0.12);
+    --non: #7E89A2;
+    --badge-fond: rgba(91, 155, 255, 0.14);
+    --ombre: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --lueur: rgba(91, 155, 255, 0.38);
   }
-  * { box-sizing: border-box; }
-  html { scrollbar-gutter: stable; }
-  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; background: var(--fond); color: var(--texte); font-family: Figtree, system-ui, sans-serif; line-height: 1.5; }
-  main { flex: 1; width: 100%; }
-  footer { width: 100%; }
-  a { color: var(--accent); }
-  /* Langue : le français ou l'anglais, selon <html lang> */
-  html[lang="fr"] .en, html[lang="en"] .fr { display: none !important; }
-  .large { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
-  header { border-bottom: 1px solid var(--ligne); }
-  header .large { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; }
-  .nom { font-family: Oswald, sans-serif; font-size: 22px; font-weight: 600; letter-spacing: 1px; color: var(--texte); text-decoration: none; }
-  .droite { display: flex; align-items: center; gap: 14px; }
-  nav { display: flex; gap: 22px; font-size: 15px; }
-  nav a { color: var(--doux); text-decoration: none; }
-  nav a:hover { color: var(--texte); }
-  .langues { display: flex; border: 1px solid var(--ligne); border-radius: 10px; overflow: hidden; background: var(--carte); }
-  .langues button { padding: 7px 12px; border: 0; background: transparent; color: var(--gris); font: 600 14px Figtree, sans-serif; cursor: pointer; }
-  .langues button[aria-pressed="true"] { background: var(--case); color: var(--texte); }
-  .theme { width: 38px; height: 36px; border-radius: 10px; border: 1px solid var(--ligne); background: var(--carte); color: var(--doux); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: color .2s, transform .2s; }
-  .theme:hover { color: var(--texte); transform: rotate(14deg); }
-  .theme .soleil { display: none; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .theme .lune { display: none; } :root:not([data-theme="light"]) .theme .soleil { display: block; } }
-  :root[data-theme="dark"] .theme .lune { display: none; } :root[data-theme="dark"] .theme .soleil { display: block; }
 
-  /* Cartes repliées */
-  .liste { display: flex; flex-direction: column; gap: 12px; padding: 24px 0 8px; }
-  .carte { background: var(--carte); border: 1px solid var(--ligne); border-radius: 18px; box-shadow: var(--ombre); overflow: hidden; }
-  .ligne { display: flex; align-items: center; gap: 14px; padding: 14px 16px; }
-  .ic { width: 48px; height: 48px; border-radius: 12px; flex: none; background: var(--case); }
-  .infos { flex: 1; min-width: 0; cursor: pointer; }
-  .infos:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
-  .infos h2 { margin: 0; font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; letter-spacing: .4px; color: var(--texte); }
-  .phrase { margin: 1px 0 0; font-size: 14.5px; color: var(--doux); }
-  .meta { margin: 2px 0 0; font-size: 12.5px; color: var(--gris); }
-  .actions { display: flex; flex-direction: column; align-items: stretch; gap: 6px; flex: none; }
-  .boutons { display: flex; align-items: center; gap: 8px; }
-  /* Télécharger et déplier : même hauteur, même arrondi */
-  .btn, .plus { height: 40px; border-radius: 12px; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 16px; background: var(--bouton); color: var(--sur-bouton); font: 700 14px Figtree, sans-serif; text-decoration: none; border: 0;
-         transition: transform .18s ease, box-shadow .18s ease, filter .18s ease; }
-  .btn svg { flex: none; transition: transform .25s ease; }
-  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px var(--lueur); filter: brightness(1.06); }
-  .btn:hover svg { transform: translateY(2px); }
-  .btn:active { transform: translateY(0); box-shadow: 0 2px 6px var(--lueur); }
-  .btn:focus-visible, .plus:focus-visible, .theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .btn.second { background: var(--case); color: var(--texte); padding: 0 14px; white-space: nowrap; }
-  .btn.second:hover { box-shadow: none; filter: none; }
-  .plus { width: 40px; border: 1px solid var(--ligne); background: transparent; color: var(--doux); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .18s, color .18s; }
-  .plus:hover { background: var(--case); color: var(--texte); }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scrollbar-gutter: stable; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--fond);
+    color: var(--texte);
+    font-family: Figtree, system-ui, -apple-system, sans-serif;
+    line-height: 1.55;
+  }
+  a { color: var(--accent); }
+  html[lang="fr"] .en, html[lang="en"] .fr { display: none !important; }
+  .large { max-width: 1200px; margin: 0 auto; padding: 0 22px; width: 100%; }
+
+  /* En-tête fixe avec effet glassmorphism */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--fond-glass);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--ligne);
+  }
+  header .large {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .nom {
+    font-family: Oswald, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: .8px;
+    color: var(--texte);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .nom::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+    background: var(--bouton);
+    box-shadow: 0 0 12px var(--lueur);
+  }
+  .filtres-header {
+    display: flex;
+    gap: 6px;
+    background: var(--case);
+    padding: 4px;
+    border-radius: 12px;
+    border: 1px solid var(--ligne);
+  }
+  .filtres-header button {
+    border: 0;
+    background: transparent;
+    color: var(--doux);
+    font: 600 13.5px Figtree, sans-serif;
+    padding: 6px 12px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background .18s, color .18s;
+  }
+  .filtres-header button:hover { color: var(--texte); }
+  .filtres-header button[aria-pressed="true"] {
+    background: var(--carte);
+    color: var(--texte);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  .droite { display: flex; align-items: center; gap: 10px; }
+  .langues {
+    display: flex;
+    border: 1px solid var(--ligne);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--carte);
+  }
+  .langues button {
+    padding: 6px 11px;
+    border: 0;
+    background: transparent;
+    color: var(--gris);
+    font: 600 13px Figtree, sans-serif;
+    cursor: pointer;
+  }
+  .langues button[aria-pressed="true"] { background: var(--case); color: var(--texte); }
+  .theme {
+    width: 36px;
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid var(--ligne);
+    background: var(--carte);
+    color: var(--doux);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color .2s, transform .2s;
+  }
+  .theme:hover { color: var(--texte); transform: rotate(12deg); }
+  .theme .soleil { display: none; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme .lune { display: none; }
+    :root:not([data-theme="light"]) .theme .soleil { display: block; }
+  }
+  :root[data-theme="dark"] .theme .lune { display: none; }
+  :root[data-theme="dark"] .theme .soleil { display: block; }
+
+  /* Hero */
+  .hero {
+    padding: 46px 0 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .hero-texte { max-width: 680px; }
+  .hero h1 {
+    margin: 0;
+    font-family: Oswald, sans-serif;
+    font-weight: 600;
+    font-size: clamp(30px, 4.5vw, 44px);
+    line-height: 1.12;
+    letter-spacing: .3px;
+  }
+  .hero p {
+    margin: 12px 0 0;
+    font-size: 17px;
+    color: var(--doux);
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+  .code-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 14px;
+    background: var(--carte);
+    border: 1px solid var(--ligne);
+    border-radius: 14px;
+    box-shadow: var(--ombre);
+    font-size: 14px;
+    color: var(--doux);
+  }
+  .code-pill strong {
+    color: var(--accent);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 15px;
+    letter-spacing: .8px;
+  }
+  .btn-mini {
+    border: 0;
+    background: var(--case);
+    color: var(--texte);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font: 600 12.5px Figtree, sans-serif;
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .btn-mini:hover { background: var(--ligne); }
+
+  /* Navigation rapide */
+  .raccourcis {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 26px;
+  }
+  .raccourcis a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 14px 7px 8px;
+    border-radius: 14px;
+    background: var(--carte);
+    border: 1px solid var(--ligne);
+    color: var(--texte);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform .15s, border-color .15s;
+  }
+  .raccourcis a:hover { transform: translateY(-1px); border-color: var(--accent); }
+  .raccourcis img { width: 26px; height: 26px; border-radius: 7px; }
+
+  /* Cartes des applis */
+  .liste { display: flex; flex-direction: column; gap: 26px; }
+  .carte {
+    background: var(--carte);
+    border: 1px solid var(--ligne);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    overflow: hidden;
+    scroll-margin-top: 86px;
+    transition: opacity .25s;
+  }
+  .carte[hidden] { display: none; }
+  .fiche {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    gap: 28px;
+    padding: 24px;
+    align-items: start;
+  }
+  .visuel { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .car {
+    position: relative;
+    background: var(--case);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--ligne);
+  }
+  .piste {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .piste::-webkit-scrollbar { display: none; }
+  .piste figure { margin: 0; flex: 0 0 100%; scroll-snap-align: start; }
+  .piste img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: var(--case);
+  }
+  figcaption {
+    padding: 9px 14px 32px;
+    font-size: 13.5px;
+    color: var(--doux);
+    text-align: center;
+    background: var(--carte);
+  }
+  figcaption strong { color: var(--texte); }
+  .fleche {
+    position: absolute;
+    top: calc((100% - 58px) / 2);
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 0;
+    background: rgba(10, 14, 23, 0.65);
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .15s;
+  }
+  .fleche:hover { background: rgba(10, 14, 23, 0.9); }
+  .fleche.g { left: 10px; }
+  .fleche.d { right: 10px; }
+  .points-car {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+  }
+  .points-car button {
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    border-radius: 50%;
+    border: 0;
+    background: var(--ligne);
+    cursor: pointer;
+    transition: width .2s, background .2s;
+  }
+  .points-car button[aria-current="true"] {
+    width: 18px;
+    border-radius: 99px;
+    background: var(--accent);
+  }
+
+  .actions { display: flex; flex-direction: column; gap: 8px; }
+  .boutons { display: flex; flex-wrap: wrap; gap: 8px; }
+  .btn, .plus {
+    height: 42px;
+    border-radius: 12px;
+    font: 600 14px Figtree, sans-serif;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .15s, box-shadow .15s, filter .15s, background .15s;
+  }
+  .btn {
+    flex: 1;
+    min-width: 140px;
+    padding: 0 18px;
+    background: var(--bouton);
+    color: var(--sur-bouton);
+    border: 0;
+  }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 18px var(--lueur); filter: brightness(1.06); }
+  .btn.second {
+    background: var(--case);
+    color: var(--texte);
+    border: 1px solid var(--ligne);
+  }
+  .btn.second:hover { box-shadow: none; filter: none; border-color: var(--accent); }
+  .plus {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--ligne);
+    color: var(--texte);
+  }
+  .plus:hover { background: var(--case); }
   .plus svg { transition: transform .22s ease; }
   .plus[aria-expanded="true"] svg { transform: rotate(180deg); }
-  @media (prefers-reduced-motion: reduce) { .btn, .btn svg, .plus svg, .theme, .detail, .detail-int, .detail-pad, .bloc-titre svg { transition: none !important; } .btn:hover, .btn:hover svg, .theme:hover { transform: none; } }
-
-  /* Détail animé : la hauteur passe de 0 à sa taille réelle (grille 0fr vers 1fr), le contenu apparaît en fondu. */
-  .detail { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
-  .detail-int { overflow: hidden; min-height: 0; visibility: hidden; transition: visibility 0s linear .3s; }
-  .detail-pad { border-top: 1px solid var(--ligne); padding: 16px; opacity: 0; transition: opacity .2s ease; }
-  .ouverte > .detail { grid-template-rows: 1fr; }
-  .ouverte > .detail > .detail-int { visibility: visible; transition-delay: 0s; }
-  .ouverte > .detail > .detail-int > .detail-pad { opacity: 1; transition-delay: .08s; }
-  .copilote { margin-bottom: 16px; padding: 12px 14px; border-radius: 12px; background: var(--case); font-size: 14px; color: var(--doux); display: flex; flex-wrap: wrap; gap: 4px 12px; }
-  .copilote strong { color: var(--accent); font-family: Oswald, sans-serif; font-weight: 500; letter-spacing: 1.2px; text-transform: uppercase; font-size: 13px; }
-  .accroche, .desc { margin: 14px 0 0; font-size: 15.5px; line-height: 1.6; color: var(--doux); }
-  .car + .accroche, .car + .desc { margin-top: 14px; }
-  .points { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-  .points > span { font-size: 12.5px; padding: 4px 10px; border-radius: 999px; background: var(--case); color: var(--doux); }
-  .points a { text-decoration: none; }
-  .nouveautes { margin-top: 16px; padding: 0 14px; border-radius: 12px; background: var(--case); }
-  .nouveautes[hidden] { display: none; }
-  .nouveautes summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; }
-  .nouveautes summary::-webkit-details-marker { display: none; }
-  .nouveautes summary svg { flex: none; color: var(--doux); transition: transform .22s ease; }
-  .nouveautes[open] summary svg { transform: rotate(180deg); }
-  .nouveautes[open] { padding-bottom: 12px; }
-  .nouveautes h3 { margin: 0; font-size: 14px; color: var(--texte); }
-  .nouveautes ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--doux); }
-  .nouveautes li { margin: 3px 0; }
-  .liens { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 14px; align-items: center; }
-  .liens a { text-decoration: none; font-weight: 600; }
-  .liens a:hover { text-decoration: underline; }
-  .compteur { color: var(--gris); font-size: 12.5px; text-align: center; }
+  .compteur { font-size: 12.5px; color: var(--gris); text-align: center; }
   .compteur:empty { display: none; }
 
-  /* Bandeau d'images */
-  .car { position: relative; background: var(--case); border-radius: 14px; overflow: hidden; }
-  .piste { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-  .piste::-webkit-scrollbar { display: none; }
-  .piste:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .piste figure { margin: 0; flex: 0 0 100%; scroll-snap-align: start; display: flex; flex-direction: column; }
-  .piste img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--case); }
-  .piste img.telephone { object-fit: contain; padding: 14px 0; }
-  figcaption { flex: 1; padding: 12px 16px 40px; font-size: 14px; line-height: 1.5; color: var(--doux); min-height: 112px; background: var(--carte); }
-  figcaption strong { color: var(--texte); }
-  .fleche { position: absolute; top: calc((100% - 112px) / 2); transform: translateY(-50%); width: 40px; height: 40px; border-radius: 20px; border: 0; background: rgba(13,17,24,.6); color: #fff; font-size: 18px; cursor: pointer; }
-  .fleche:hover { background: rgba(13,17,24,.85); }
-  .fleche.g { left: 10px; } .fleche.d { right: 10px; }
-  .points-car { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 8px; }
-  .points-car button { width: 8px; height: 8px; padding: 0; border-radius: 50%; border: 0; background: var(--ligne); cursor: pointer; }
-  .points-car button[aria-current="true"] { background: var(--accent); }
-  .car.seule .fleche, .car.seule .points-car { display: none; }
-  .car.seule figcaption { min-height: 0; padding-bottom: 14px; }
+  .texte { display: flex; flex-direction: column; }
+  .tete { display: flex; gap: 14px; align-items: center; }
+  .ic { width: 54px; height: 54px; border-radius: 14px; background: var(--case); flex: none; }
+  .infos h2 {
+    margin: 0;
+    font-family: Oswald, sans-serif;
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: .3px;
+    line-height: 1.15;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 99px;
+    background: var(--badge-fond);
+    color: var(--accent);
+  }
+  .badge.gris { background: var(--case); color: var(--doux); }
+  .desc { margin: 14px 0 0; font-size: 15.5px; color: var(--texte); }
+  .presente {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 14.5px;
+    color: var(--doux);
+  }
+  .presente li {
+    position: relative;
+    padding-left: 18px;
+  }
+  .presente li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .presente strong { color: var(--texte); }
+  .note-bas { margin: 14px 0 0; font-size: 13.5px; color: var(--gris); }
+  .liens { margin-top: 10px; font-size: 14px; }
+  .liens a { text-decoration: none; font-weight: 600; }
+  .liens a:hover { text-decoration: underline; }
 
-  /* Comparatif et installation, repliés */
-  .bloc { margin-top: 12px; }
-  .bloc-titre { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border: 0; background: transparent; color: var(--texte); font: 600 16px Figtree, sans-serif; text-align: left; cursor: pointer; }
-  .bloc-titre:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 18px; }
-  .bloc-titre svg { flex: none; color: var(--gris); transition: transform .22s ease; }
-  .bloc-titre[aria-expanded="true"] svg { transform: rotate(180deg); }
-  .detail-pad.contenu { border-top: 0; padding: 2px 16px 18px; color: var(--doux); font-size: 15px; }
-  .detail-pad.contenu > p { margin: 0 0 14px; }
-  .tableau { border: 1px solid var(--ligne); border-radius: 14px; background: var(--carte); overflow-x: auto; }
-  .tableau table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
-  .tableau th, .tableau td { padding: 10px 14px; text-align: left; border-bottom: 1px solid var(--ligne); }
-  .tableau tr:last-child th, .tableau tr:last-child td { border-bottom: 0; }
-  .tableau thead th { font-family: Oswald, sans-serif; font-weight: 500; font-size: 16px; letter-spacing: .4px; color: var(--texte); background: var(--case); }
-  .tableau tbody th { font-weight: 500; color: var(--texte); }
-  .tableau td { color: var(--doux); width: 26%; }
-  .tableau td.oui { color: var(--oui); font-weight: 600; }
-  .tableau td.non { color: var(--gris); }
-  .tableau small { display: block; margin-top: 2px; font-size: 12.5px; color: var(--gris); font-weight: 400; }
-  .note-tableau { margin: 10px 2px 0; font-size: 12.5px; color: var(--gris); }
-  .onglets { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .onglets button { display: flex; align-items: center; gap: 8px; padding: 7px 14px 7px 8px; border-radius: 12px; border: 1px solid var(--ligne); background: transparent; color: var(--doux); font: 600 14px Figtree, sans-serif; cursor: pointer; }
+  /* Détail Nouveautés */
+  .detail { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .28s ease; }
+  .detail-int { overflow: hidden; min-height: 0; }
+  .carte.ouverte > .detail { grid-template-rows: 1fr; }
+  .detail-pad { border-top: 1px solid var(--ligne); padding: 16px 24px 20px; background: var(--case); }
+  .detail-pad h3 { margin: 0 0 8px; font-size: 14.5px; color: var(--texte); }
+  .detail-pad ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--doux); }
+  .detail-pad li { margin: 4px 0; }
+
+  /* Sections Comparatif & Installer */
+  .section-bloc {
+    margin-top: 34px;
+    background: var(--carte);
+    border: 1px solid var(--ligne);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 26px 24px;
+    scroll-margin-top: 86px;
+  }
+  .section-bloc h2 {
+    margin: 0 0 8px;
+    font-family: Oswald, sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+  }
+  .section-bloc > p { margin: 0 0 18px; color: var(--doux); font-size: 15px; }
+
+  .tableau-wrap { overflow-x: auto; border: 1px solid var(--ligne); border-radius: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+  th, td { padding: 11px 16px; text-align: left; border-bottom: 1px solid var(--ligne); }
+  tr:last-child th, tr:last-child td { border-bottom: 0; }
+  thead th { background: var(--case); font-family: Oswald, sans-serif; font-weight: 500; font-size: 16px; color: var(--texte); }
+  tbody th { font-weight: 500; color: var(--texte); }
+  .pill { display: inline-block; padding: 2px 10px; border-radius: 99px; font-size: 13px; font-weight: 600; }
+  .pill.oui { background: var(--oui-fond); color: var(--oui); }
+  .pill.non { background: var(--case); color: var(--non); }
+  .note-tableau { margin: 12px 0 0; font-size: 12.5px; color: var(--gris); }
+
+  .onglets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .onglets button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px 8px 8px;
+    border-radius: 12px;
+    border: 1px solid var(--ligne);
+    background: transparent;
+    color: var(--doux);
+    font: 600 14px Figtree, sans-serif;
+    cursor: pointer;
+  }
   .onglets button img { width: 24px; height: 24px; border-radius: 6px; }
-  .onglets button[aria-selected="true"] { background: var(--case); border-color: var(--accent); color: var(--texte); }
-  .etape { margin-top: 14px; background: var(--case); border-radius: 14px; padding: 18px; }
+  .onglets button[aria-selected="true"] {
+    background: var(--case);
+    border-color: var(--accent);
+    color: var(--texte);
+  }
+  .etape { background: var(--case); border-radius: 16px; padding: 20px; }
   .etape[hidden] { display: none; }
   .besoin { margin: 0 0 14px; font-size: 14px; color: var(--gris); }
   ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; counter-reset: e; }
-  ol > li > div { min-width: 0; padding-top: 2px; }
-  ol > li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.5; color: var(--doux); counter-increment: e; }
-  ol > li::before { content: counter(e); width: 26px; height: 26px; flex: none; border-radius: 13px; background: var(--bouton); color: var(--sur-bouton); font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center; margin-top: -2px; }
-  pre { margin: 8px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--fond); color: var(--texte); font-size: 13px; line-height: 1.7; white-space: pre-wrap; word-break: break-all; }
-  footer .large { padding-top: 30px; padding-bottom: 48px; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: var(--gris); }
+  ol > li { display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px; color: var(--doux); counter-increment: e; }
+  ol > li::before {
+    content: counter(e);
+    width: 26px;
+    height: 26px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--bouton);
+    color: var(--sur-bouton);
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .cmd-wrap { position: relative; margin-top: 8px; }
+  pre {
+    margin: 0;
+    padding: 12px 76px 12px 14px;
+    border-radius: 10px;
+    background: var(--fond);
+    border: 1px solid var(--ligne);
+    color: var(--texte);
+    font-size: 13px;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    word-break: break-all;
+  }
+  .copy-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: 1px solid var(--ligne);
+    background: var(--carte);
+    color: var(--texte);
+    border-radius: 8px;
+    padding: 4px 10px;
+    font: 600 12px Figtree, sans-serif;
+    cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
 
-  @media (max-width: 600px) {
-    nav { display: none; }
-    .ligne { flex-wrap: wrap; }
-    .infos { flex: 1 1 calc(100% - 64px); }
-    .actions { width: 100%; }
-    .boutons .btn { flex: 1; }
-    .boutons { flex-wrap: wrap; }
-    .boutons .btn.second { order: 3; flex-basis: 100%; }
+  footer { margin-top: 40px; border-top: 1px solid var(--ligne); padding: 28px 0 46px; font-size: 13px; color: var(--gris); }
+  footer .large { display: flex; flex-direction: column; gap: 8px; }
+
+  @media (max-width: 880px) {
+    .fiche { grid-template-columns: 1fr; padding: 18px; gap: 20px; }
+    .filtres-header { order: 3; width: 100%; overflow-x: auto; }
   }
 
+  /* Version mélangée */
+  [hidden] { display: none !important; }
+  .hero-texte { max-width: 800px; }
+  .hero h1 { font-size: clamp(28px, 4vw, 40px); }
+  .btn, .plus { white-space: nowrap; }
+  .fiche .note-bas + .liens, .fiche .liens { margin-top: 12px; }
+  /* Barres verticales de chaque côté de l'image ; sur écran tactile, on glisse au doigt. */
+  .car { display: grid; grid-template-columns: 28px minmax(0, 1fr) 28px; column-gap: 8px; background: none; border: 0; border-radius: 0; overflow: visible; }
+  .car .piste { grid-column: 2; grid-row: 1; }
+  .car .piste img { border-radius: 14px; }
+  .car figcaption { background: none; padding: 9px 0 26px; }
+  .car .points-car { bottom: 4px; }
+  .car .fleche { position: static; transform: none; grid-row: 1; width: 28px; height: calc(100% - 56px); border-radius: 10px; border: 1px solid var(--ligne); background: var(--case); color: var(--texte); font-size: 22px; padding: 0; }
+  .car .fleche.g { grid-column: 1; }
+  .car .fleche.d { grid-column: 3; }
+  .car .fleche:hover, .car .fleche:focus-visible { background: var(--bouton); border-color: var(--bouton); color: var(--sur-bouton); }
+  @media (max-width: 600px), (hover: none) and (pointer: coarse) {
+    .car { grid-template-columns: minmax(0, 1fr); }
+    .car .piste { grid-column: 1; }
+    .car .fleche { display: none; }
+  }
+  td small { display: block; margin-top: 4px; color: var(--gris); font-size: 12.5px; }
+  .raccourcis a.ici { background: var(--case); border-color: var(--accent); }
+  .contenu { min-width: 0; }
+  .carte, .section-bloc { scroll-margin-top: 82px; }
+  @media (min-width: 1240px) {
+    .large { max-width: 1340px; }
+    .page { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 28px; align-items: start; }
+    .raccourcis { position: sticky; top: 82px; flex-direction: column; flex-wrap: nowrap; margin: 0; }
+    .raccourcis a { padding: 9px 12px 9px 9px; font-size: 15px; }
+    .raccourcis img { width: 30px; height: 30px; }
+  }
+  @media (max-width: 880px) {
+    header { position: static; }
+    .filtres-header { scrollbar-width: none; }
+    .filtres-header button { flex: 1 0 auto; }
+    .carte, .section-bloc { scroll-margin-top: 14px; }
+    .hero { padding-top: 28px; }
+    .etape { padding: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
 </style>
 </head>
 <body>
@@ -198,16 +633,18 @@
 <header>
   <div class="large">
     <a class="nom" href="./"><span class="fr">Applis Android</span><span class="en">Android apps</span></a>
+    <div class="filtres-header" role="group" aria-label="Filtrer par plateforme / Filter by platform">
+      <button type="button" data-filtre="all" aria-pressed="true"><span class="fr">Toutes</span><span class="en">All</span></button>
+      <button type="button" data-filtre="tv" aria-pressed="false">Google TV</button>
+      <button type="button" data-filtre="auto" aria-pressed="false">Android Auto</button>
+      <button type="button" data-filtre="phone" aria-pressed="false"><span class="fr">Téléphone</span><span class="en">Phone</span></button>
+    </div>
     <div class="droite">
-      <nav>
-        <a href="#liste"><span class="fr">Applis</span><span class="en">Apps</span></a>
-        <a href="#installer" data-ouvre="installer"><span class="fr">Installer</span><span class="en">Install</span></a>
-      </nav>
-      <button type="button" class="theme" id="theme" aria-label="Thème clair ou sombre / Light or dark theme" title="Thème / Theme">
+      <button type="button" class="theme" id="theme" aria-label="Thème clair ou sombre">
         <svg class="soleil" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         <svg class="lune" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
       </button>
-      <div class="langues" role="group" aria-label="Langue / Language">
+      <div class="langues" role="group" aria-label="Langue">
         <button type="button" data-langue="fr" aria-pressed="true">FR</button>
         <button type="button" data-langue="en" aria-pressed="false">EN</button>
       </div>
@@ -216,433 +653,376 @@
 </header>
 
 <main class="large">
+  <section class="hero">
+    <div class="hero-texte">
+      <h1><span class="fr">Des applis Android gratuites, sans publicité</span><span class="en">Free Android apps, without ads</span></h1>
+      <p><span class="fr">Conçues pour votre voiture, votre Google TV et votre téléphone. En français et en anglais.</span><span class="en">Built for your car, your Google TV and your phone. In French and English.</span></p>
+    </div>
+    <div class="hero-actions">
+      <div class="code-pill">
+        <span>Downloader : <strong>3615698</strong></span>
+        <button type="button" class="btn-mini" data-copy="3615698"><span class="fr">Copier</span><span class="en">Copy</span></button>
+      </div>
+      <a class="btn second" style="flex:none; min-width:auto; padding:0 16px;" href="#installer"><span class="fr">Guide d'installation</span><span class="en">Install guide</span></a>
+    </div>
+  </section>
+
+  <div class="page">
+  <nav class="raccourcis" aria-label="Applis">
+    <a href="#autokit"><img src="images/icone-autokit.png" alt="">AutoKit</a>
+    <a href="#tvlauncher"><img src="images/icone-tvlauncher.png" alt="">TV Launcher</a>
+    <a href="#tvlauncherlite"><img src="images/icone-tvlauncherlite.png" alt="">TV Launcher Lite</a>
+    <a href="#tvmate"><img src="images/icone-tvmate.png" alt="">TVMate</a>
+    <a href="#tvstation"><img src="images/icone-tvstation.png" alt="">TV Station</a>
+  </nav>
+  <div class="contenu">
   <div class="liste" id="liste">
-<article class="carte" id="tvlauncher" data-app="tvlauncher">
-  <div class="ligne">
-    <img class="ic" src="images/icone-tvlauncher.png" alt="">
-    <div class="infos" role="button" tabindex="0" aria-expanded="false" aria-controls="detail-tvlauncher">
-      <h2>TV Launcher</h2>
-      <p class="phrase"><span class="fr">Votre accueil Google TV, sans publicité, avec films, séries et lecteur.</span><span class="en">Your Google TV home screen, without ads, with films, series and a player.</span></p>
-      <p class="meta"><span class="fr">Google TV · Chromecast</span><span class="en">Google TV · Chromecast</span> · <span class="version" data-app="tvlauncher"><span class="fr">Version 1.2.1 · 10 nov. 2026</span><span class="en">Version 1.2.1 · Nov 10, 2026</span></span></p>
-    </div>
-    <div class="actions">
-      <div class="boutons">
-        <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvlauncher-1.2.1/TVLauncher.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
-        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-tv"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
-        <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvlauncher" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
-      </div>
-      <span class="compteur" data-app="tvlauncher"></span>
-    </div>
-  </div>
-  <div class="detail" id="detail-tvlauncher" inert><div class="detail-int"><div class="detail-pad">
-    
-    <div class="car" data-intervalle="5000">
-    <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TV Launcher / TV Launcher screenshots">
-      <figure><img src="images/tvlauncher/accueil.jpg" width="1280" height="720" alt="Accueil de TV Launcher : barre d'applis en bas, sur une photo de montagne en noir et blanc, avec la musique en cours dans la ligne d'infos">
-        <figcaption><span class="fr"><strong>L'accueil.</strong> La barre d'applis, l'heure, la météo et un fond d'écran (photo, ou fanart du film choisi).</span><span class="en"><strong>Home.</strong> The app bar, the time, the weather and a wallpaper (a photo, or the fanart of the selected film).</span></figcaption></figure>
-      <figure><img src="images/tvlauncher/films.jpg" width="1280" height="720" loading="lazy" alt="Films : grille d'affiches, avec Grille, Liste et Vitrine, la recherche et le tri en haut">
-        <figcaption><span class="fr"><strong>Films.</strong> La bibliothèque en affiches, lue sur votre NAS ou votre clé USB. En haut : Grille, Liste ou Vitrine, la recherche et le tri. L'année, la durée et la note du titre sélectionné sont lues dans sa fiche NFO. <em>Titres d'exemple.</em></span><span class="en"><strong>Films.</strong> Your library as posters, read from your NAS or USB drive. At the top: Grid, List or Showcase, search and sorting. The year, runtime and rating of the selected title are read from its NFO file. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/series.jpg" width="1280" height="720" loading="lazy" alt="Séries : grille d'affiches, avec année, note, saisons et épisodes">
-        <figcaption><span class="fr"><strong>Séries.</strong> Les séries en affiches, avec l'année, la note, le nombre de saisons et d'épisodes, et l'épisode à voir. <em>Titres d'exemple.</em></span><span class="en"><strong>Series.</strong> TV shows as posters, with year, rating, number of seasons and episodes, and the episode to watch. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/page-serie.jpg" width="1280" height="720" loading="lazy" alt="Page d'une série : saisons en haut, épisodes dessous">
-        <figcaption><span class="fr"><strong>Page d'une série.</strong> Les saisons en haut, les épisodes dessous. ◀ ▶ sur un épisode changent de saison, et le curseur se place sur l'épisode à voir. <em>Titres d'exemple.</em></span><span class="en"><strong>Series page.</strong> Seasons at the top, episodes below. ◀ ▶ on an episode switch season, and the cursor lands on the episode to watch. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/menu-appui-long.jpg" width="1280" height="720" loading="lazy" alt="Menu d'un film : lire, marquer comme vu, infos, changer les images, changer les infos">
-        <figcaption><span class="fr"><strong>Appui long.</strong> Sur un film : lire ou reprendre, marquer comme vu, Infos, changer les images, changer les infos. <em>Titres d'exemple.</em></span><span class="en"><strong>Long press.</strong> On a film: play or resume, mark as watched, Info, change images, change info. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/infos-fiche.jpg" width="1280" height="720" loading="lazy" alt="Infos d'un film : phrase d'accroche, résumé, réalisateur">
-        <figcaption><span class="fr"><strong>Infos.</strong> La fiche du film : phrase d'accroche, résumé, réalisateur, genres, casting. ▲ ▼ pour défiler. <em>Titres d'exemple.</em></span><span class="en"><strong>Info.</strong> The film's file: tagline, plot, director, genres, cast. ▲ ▼ to scroll. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/changer-images.jpg" width="1280" height="720" loading="lazy" alt="Changer les images : recherche TMDB, affiches et fanarts proposés">
-        <figcaption><span class="fr"><strong>Changer les images.</strong> Recherche sur TMDB : on choisit l'affiche et le fanart, qui sont écrits sur le NAS. L'ancienne image est gardée. <em>Titres d'exemple.</em></span><span class="en"><strong>Change images.</strong> TMDB search: pick the poster and fanart, which are written to the NAS. The old image is kept. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/changer-infos.jpg" width="1280" height="720" loading="lazy" alt="Changer les infos : aperçu de la fiche TMDB avant d'écrire le NFO">
-        <figcaption><span class="fr"><strong>Changer les infos.</strong> Aperçu de la fiche TMDB, puis écriture du fichier NFO sur le NAS, après confirmation. <em>Titres d'exemple.</em></span><span class="en"><strong>Change info.</strong> A preview of the TMDB entry, then the NFO file is written to the NAS, after confirmation. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvlauncher/meteo.jpg" width="1280" height="720" loading="lazy" alt="Météo : température, ressenti et prévisions sur cinq jours">
-        <figcaption><span class="fr"><strong>Météo.</strong> La météo du moment et les prévisions sur cinq jours.</span><span class="en"><strong>Weather.</strong> Current weather and a five-day forecast.</span></figcaption></figure>
-      <figure><img src="images/tvlauncher/menu-rapide.jpg" width="1280" height="720" loading="lazy" alt="Menu rapide : Wi-Fi, sortie audio, réglages de l'accueil, paramètres Google TV, éteindre">
-        <figcaption><span class="fr"><strong>Menu rapide.</strong> Depuis la date : Wi-Fi, sortie audio, réglages de l'accueil, paramètres Google TV, éteindre.</span><span class="en"><strong>Quick menu.</strong> From the date: Wi-Fi, audio output, home settings, Google TV settings, power.</span></figcaption></figure>
-      <figure><img src="images/tvlauncher/reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages de l'accueil : disposition, barre, fond d'écran, applis, films et séries, lecture, synchro">
-        <figcaption><span class="fr"><strong>Réglages.</strong> Disposition, barre, fond d'écran, applis, films et séries, lecture, et synchro entre plusieurs TV.</span><span class="en"><strong>Settings.</strong> Layout, bar, wallpaper, apps, films and series, playback, and sync between several TVs.</span></figcaption></figure>
-      <figure><img src="images/tvlauncher/reglages-video.jpg" width="1280" height="720" loading="lazy" alt="Réglages de la vidéo : langue audio, sortie son, sous-titres, sauts et flèches">
-        <figcaption><span class="fr"><strong>Vidéo.</strong> Langue audio (par défaut, version originale, français ou anglais), sortie son, sous-titres, durée des sauts et rôle des flèches ▲ ▼. Une télécommande, un clavier ou une manette suffisent pour tout piloter.</span><span class="en"><strong>Video.</strong> Audio language (default, original version, French or English), sound output, subtitles, skip length and the role of the ▲ ▼ arrows. A remote, a keyboard or a gamepad is enough to control everything.</span></figcaption></figure>
-    </div>
-    <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
-    <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
-    <div class="points-car"></div>
-  </div>
-    <p class="accroche">
-    <span class="fr">Votre accueil Google TV, sans publicité : un launcher alternatif pour vos applis, l'heure et la météo. Vous pouvez aussi y ajouter votre propre bibliothèque de films et séries, présentée en affiches et lue par un lecteur intégré, basé sur le moteur VLC.</span>
-    <span class="en">Your Google TV home screen, without ads: an alternative launcher for your apps, the time and the weather. You can also add your own library of films and series, shown as posters and played by a built-in player based on the VLC engine.</span>
-  </p>
-    <p class="desc">
-        <span class="fr">Un écran d'accueil simple pour Google TV : vos applis, l'heure, la météo et votre fond d'écran. Explorateur de fichiers, bibliothèque de films et séries et lecteur vidéo intégrés pour le NAS et les clés USB. Son style s'inspire du thème Aeon Nox: SiLVO de Kodi.</span>
-        <span class="en">A simple home screen for Google TV: your apps, the time, the weather and your wallpaper. A file explorer, a film and series library and a video player are built in, for your NAS and USB drives. Its look is inspired by Kodi's Aeon Nox: SiLVO theme.</span>
-      </p>
-    <div class="points">
-        <span><span class="fr">Sans publicité</span><span class="en">No ads</span></span>
-        <span><span class="fr">Barre ou liste verticale</span><span class="en">Bar or vertical list</span></span>
-        <span><span class="fr">Films et séries en grille, liste ou vitrine, avec tri</span><span class="en">Films and series as grid, list or showcase, with sorting</span></span>
-        <span><span class="fr">Fiches NFO</span><span class="en">NFO files</span></span>
-        <span><span class="fr">Musique en cours</span><span class="en">Now playing</span></span>
-        <span><span class="fr">Télécommande, clavier ou manette</span><span class="en">Remote, keyboard or gamepad</span></span>
-        <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
-        <span><a href="#tvmate"><span class="fr">Copilote TVMate sur téléphone</span><span class="en">TVMate phone copilot</span></a></span>
-      </div>
-    <details class="nouveautes" data-app="tvlauncher" hidden>
-      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-      <ul class="fr"></ul><ul class="en"></ul>
-    </details>
-    <div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec la version Lite</span><span class="en">Compare with the Lite version</span></a></div>
-  </div></div></div>
-</article>
-<article class="carte" id="tvlauncherlite" data-app="tvllite">
-  <div class="ligne">
-    <img class="ic" src="images/icone-tvlauncherlite.png" alt="">
-    <div class="infos" role="button" tabindex="0" aria-expanded="false" aria-controls="detail-tvlauncherlite">
-      <h2>TV Launcher Lite</h2>
-      <p class="phrase"><span class="fr">La version légère : l'accueil seul, sans connexion à Internet.</span><span class="en">The light version: the home screen only, with no internet connection.</span></p>
-      <p class="meta"><span class="fr">Google TV · Chromecast</span><span class="en">Google TV · Chromecast</span> · <span class="version" data-app="tvllite"><span class="fr">Version 1.0.1 · 10 nov. 2026</span><span class="en">Version 1.0.1 · Nov 10, 2026</span></span></p>
-    </div>
-    <div class="actions">
-      <div class="boutons">
-        <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvllite-1.0.1/TVLauncherLite.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
-        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ll"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
-        <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvlauncherlite" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
-      </div>
-      <span class="compteur" data-app="tvllite"></span>
-    </div>
-  </div>
-  <div class="detail" id="detail-tvlauncherlite" inert><div class="detail-int"><div class="detail-pad">
-    
-    <div class="car" data-intervalle="5000">
-    <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TV Launcher Lite / TV Launcher Lite screenshots">
-      <figure><img src="images/tvlauncherlite/accueil-barre.jpg" width="1280" height="720" alt="TV Launcher Lite : barre d'applis au milieu de l'écran, avec la date et l'heure dans la ligne du haut">
-        <figcaption><span class="fr"><strong>La barre.</strong> Les applis défilent au centre de l'écran, avec le nom de la TV, la date et l'heure en dessous.</span><span class="en"><strong>The bar.</strong> Apps scroll across the middle of the screen, with the TV's name, the date and the time on the line above.</span></figcaption></figure>
-      <figure><img src="images/tvlauncherlite/accueil-liste.jpg" width="1280" height="720" loading="lazy" alt="TV Launcher Lite : liste verticale d'applis à gauche de l'écran">
-        <figcaption><span class="fr"><strong>La liste.</strong> Les applis en liste verticale, à gauche, pour voir le fond d'écran en grand.</span><span class="en"><strong>The list.</strong> Apps in a vertical list on the left, to leave the wallpaper in full view.</span></figcaption></figure>
-      <figure><img src="images/tvlauncherlite/accueil-grille.jpg" width="1280" height="720" loading="lazy" alt="TV Launcher Lite : applis en grille de bannières, sous la ligne du haut">
-        <figcaption><span class="fr"><strong>La grille.</strong> Toutes les applis d'un coup d'œil, en bannières, sous la ligne du haut.</span><span class="en"><strong>The grid.</strong> All your apps at a glance, as banners, under the top line.</span></figcaption></figure>
-      <figure><img src="images/tvlauncherlite/reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages de l'accueil : disposition, couleur d'accent, sélection, bouton Accueil, bouton Éteindre">
-        <figcaption><span class="fr"><strong>Les réglages.</strong> Disposition, couleur d'accent, sélection, fond d'écran, applis (masquer, ranger, dossiers), musique en cours. Tout reste dans la TV.</span><span class="en"><strong>Settings.</strong> Layout, accent colour, selection, wallpaper, apps (hide, reorder, folders), now playing. Everything stays on the TV.</span></figcaption></figure>
-      <figure><img src="images/tvlauncherlite/reglages-disposition.jpg" width="1280" height="720" loading="lazy" alt="Choix de la disposition : barre horizontale, liste verticale ou grille">
-        <figcaption><span class="fr"><strong>Trois dispositions.</strong> Barre horizontale, liste verticale ou grille : on change quand on veut, et le fond d'écran peut être une couleur unie, un dégradé ou une photo de la TV ou d'une clé USB.</span><span class="en"><strong>Three layouts.</strong> Horizontal bar, vertical list or grid: switch whenever you like, and the wallpaper can be a solid colour, a gradient or a photo from the TV or a USB drive.</span></figcaption></figure>
-    </div>
-    <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
-    <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
-    <div class="points-car"></div>
-  </div>
-    <p class="accroche">
-    <span class="fr">Un accueil Google TV simple, sans publicité et sans connexion à Internet : vos applis, l'heure et le fond d'écran de votre choix. Rien d'autre.</span>
-    <span class="en">A simple Google TV home screen, without ads and without any internet connection: your apps, the time and the wallpaper of your choice. Nothing else.</span>
-  </p>
-    <p class="desc">
-        <span class="fr">TV Launcher Lite reprend l'accueil de TV Launcher et rien d'autre : pas de bibliothèque de films, pas de lecteur, pas de réseau, pas de météo. Il n'a même pas l'autorisation d'accéder à Internet. Ses réglages sont gardés sur la TV, en français ou en anglais selon la langue du système.</span>
-        <span class="en">TV Launcher Lite keeps the TV Launcher home screen and nothing else: no film library, no player, no network, no weather. It does not even have permission to access the internet. Its settings are kept on the TV, in French or English depending on the system language.</span>
-      </p>
-    <div class="points">
-        <span><span class="fr">Sans publicité</span><span class="en">No ads</span></span>
-        <span><span class="fr">Aucune connexion à Internet</span><span class="en">No internet connection</span></span>
-        <span><span class="fr">Barre, liste ou grille</span><span class="en">Bar, list or grid</span></span>
-        <span><span class="fr">Fond uni, dégradé ou photo</span><span class="en">Solid, gradient or photo wallpaper</span></span>
-        <span><span class="fr">Musique en cours</span><span class="en">Now playing</span></span>
-        <span><span class="fr">Télécommande, clavier ou manette</span><span class="en">Remote, keyboard or gamepad</span></span>
-        <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
-      </div>
-    <details class="nouveautes" data-app="tvllite" hidden>
-      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-      <ul class="fr"></ul><ul class="en"></ul>
-    </details>
-    <div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec TV Launcher</span><span class="en">Compare with TV Launcher</span></a></div>
-  </div></div></div>
-</article>
-<article class="carte" id="tvmate" data-app="tvmate">
-  <div class="ligne">
-    <img class="ic" src="images/icone-tvmate.png" alt="">
-    <div class="infos" role="button" tabindex="0" aria-expanded="false" aria-controls="detail-tvmate">
-      <h2>TVMate</h2>
-      <p class="phrase"><span class="fr">Le copilote de TV Launcher sur téléphone, surtout pour gérer les pochettes, fanarts et fiches de vos films et séries, avec une clé TMDB gratuite.</span><span class="en">TV Launcher's phone copilot, mainly to manage the posters, fanart and info files of your films and series, with a free TMDB key.</span></p>
-      <p class="meta"><span class="fr">Téléphone Android 8+</span><span class="en">Android 8+ phone</span> · <span class="version" data-app="tvmate"><span class="fr">Version 1.0.4 · 5 déc. 2026</span><span class="en">Version 1.0.4 · Dec 5, 2026</span></span></p>
-    </div>
-    <div class="actions">
-      <div class="boutons">
-        <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvmate-1.0.4/TVMate.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
-        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-tm"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
-        <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvmate" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
-      </div>
-      <span class="compteur" data-app="tvmate"></span>
-    </div>
-  </div>
-  <div class="detail" id="detail-tvmate" inert><div class="detail-int"><div class="detail-pad">
-    <div class="copilote">
-    <strong><span class="fr">Copilote de TV Launcher</span><span class="en">TV Launcher copilot</span></strong>
-    <span><span class="fr">TVMate fonctionne avec TV Launcher uniquement : il ne sert pas avec TV Launcher Lite, qui n'a ni films, ni séries, ni réseau.</span><span class="en">TVMate works with TV Launcher only: it is not used with TV Launcher Lite, which has no films, no series and no network.</span></span>
-  </div>
-    <div class="car" data-intervalle="5000">
-    <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TVMate / TVMate screenshots">
-      <figure><img src="images/tvmate-liste.jpg" width="1280" height="720" alt="TVMate : la liste des films et des séries, avec ce qui manque à chacun">
-        <figcaption><span class="fr"><strong>La liste.</strong> Vos films et séries, lus sur le même partage que TV Launcher, avec leur pochette. Trois repères disent ce qui est déjà en place : pochette, fanart et fiche NFO. Une loupe et des filtres montrent d'un coup ce qui manque. On tire la liste vers le bas pour l'actualiser, et on balaie pour passer des films aux séries. <em>Titres d'exemple.</em></span><span class="en"><strong>The list.</strong> Your films and series, read from the same share as TV Launcher, with their poster. Three marks show what is already there: poster, fanart and NFO file. A magnifier and filters show at a glance what is missing. Pull the list down to refresh it, and swipe to go from films to series. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvmate-images.jpg" width="1280" height="720" loading="lazy" alt="TVMate : choisir une pochette ou un fanart parmi les propositions de TMDB">
-        <figcaption><span class="fr"><strong>Pochette et fanart.</strong> TMDB propose des images, vous en choisissez une, vous confirmez : elle remplace l'ancienne sur le partage, et TV Launcher l'affiche aussitôt. Si TVMate se trompe de film, « Changer » permet de choisir la bonne fiche TMDB. <em>Titres d'exemple.</em></span><span class="en"><strong>Poster and fanart.</strong> TMDB suggests images, you pick one and confirm: it replaces the old one on the share, and TV Launcher shows it right away. If TVMate picks the wrong film, “Change” lets you choose the right TMDB entry. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvmate-nfo.jpg" width="1280" height="720" loading="lazy" alt="TVMate : la fiche NFO d'un film, en cases à remplir ou à corriger">
-        <figcaption><span class="fr"><strong>La fiche NFO.</strong> Les informations du film en cases, déjà remplies avec la fiche existante : titre, année, note, durée, accroche, résumé, genres, studios, pays, réalisateur et acteurs. Un bouton les remplit depuis TMDB, dans la langue de votre choix, et chaque case se corrige à la main avant d'enregistrer. TV Launcher lit ces fiches pour afficher les informations de chaque titre. <em>Titres d'exemple.</em></span><span class="en"><strong>The NFO file.</strong> The film's information in fields, already filled with the existing file: title, year, rating, runtime, tagline, plot, genres, studios, countries, director and actors. One button fills them from TMDB, in the language of your choice, and each field can be edited by hand before saving. TV Launcher reads these files to show each title's information. <em>Sample titles.</em></span></figcaption></figure>
-      <figure><img src="images/tvmate-reglages.jpg" width="1280" height="720" loading="lazy" alt="TVMate : les réglages de TV Launcher, modifiés depuis le téléphone">
-        <figcaption><span class="fr"><strong>Les réglages de TV Launcher.</strong> Disposition, barre, couleur d'accent, musique, vue des films, lecteur, fond d'écran : tout se règle depuis le téléphone, même TV éteinte. Le changement n'est pas instantané : chaque TV le prend à son retour sur l'accueil (ou en entrant dans Films, Séries ou Fichiers), au plus toutes les 30 secondes.</span><span class="en"><strong>TV Launcher settings.</strong> Layout, bar, accent colour, music, films view, player, wallpaper: everything can be set from the phone, even with the TV off. The change is not instant: each TV picks it up when it returns to the home screen (or when entering Films, Series or Files), at most every 30 seconds.</span></figcaption></figure>
-      <figure><img src="images/tvmate-reglages2.jpg" width="1280" height="720" loading="lazy" alt="TVMate : réglages de la bibliothèque, du lecteur et du fond d'écran de TV Launcher">
-        <figcaption><span class="fr"><strong>Bibliothèque, lecteur, fond d'écran.</strong> Vue des films et des séries, regroupement des sagas, langue audio (dont l'anglais), sous-titres, rôle des flèches, fond d'écran : tout ce que TV Launcher partage entre vos TV se règle depuis le téléphone.</span><span class="en"><strong>Library, player, wallpaper.</strong> Films and series view, saga grouping, audio language (English included), subtitles, arrow roles, wallpaper: everything TV Launcher shares between your TVs can be set from the phone.</span></figcaption></figure>
-    </div>
-    <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
-    <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
-    <div class="points-car"></div>
-  </div>
-    <p class="accroche">
-    <span class="fr">Depuis votre téléphone, choisissez les pochettes, les fanarts et les fiches de vos films et séries, et réglez TV Launcher à distance.</span>
-    <span class="en">From your phone, pick the posters, fanart and info files of your films and series, and set up TV Launcher remotely.</span>
-  </p>
-    <p class="desc">
-        <span class="fr">TVMate se connecte au partage réseau où sont vos films et vos séries, le même que celui de TV Launcher. Elle montre ce qui manque à chaque titre (pochette, fanart, fiche NFO), propose les images et la fiche de TMDB, et remplace les fichiers sur le partage après votre confirmation. Elle sert aussi de télécommande de réglages : tout ce que TV Launcher partage entre vos TV se change depuis le téléphone, même quand la TV est éteinte.</span>
-        <span class="en">TVMate connects to the network share where your films and series are, the same one TV Launcher uses. It shows what each title is missing (poster, fanart, NFO file), suggests images and the info file from TMDB, and replaces the files on the share once you confirm. It is also a remote control for settings: everything TV Launcher shares between your TVs can be changed from the phone, even when the TV is off.</span>
-      </p>
-    <div class="points">
-        <span><span class="fr">Pochette, fanart et NFO depuis TMDB</span><span class="en">Poster, fanart and NFO from TMDB</span></span>
-        <span><span class="fr">Réglages de TV Launcher à distance</span><span class="en">Remote TV Launcher settings</span></span>
-        <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
-        <span><span class="fr">Thème clair ou sombre</span><span class="en">Light or dark theme</span></span>
-        <span><span class="fr">Sans publicité</span><span class="en">No ads</span></span>
-      </div>
-    <details class="nouveautes" data-app="tvmate" hidden>
-      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-      <ul class="fr"></ul><ul class="en"></ul>
-    </details>
-  </div></div></div>
-</article>
-<article class="carte" id="tvstation" data-app="tvstation">
-  <div class="ligne">
-    <img class="ic" src="images/icone-tvstation.png" alt="">
-    <div class="infos" role="button" tabindex="0" aria-expanded="false" aria-controls="detail-tvstation">
-      <h2>TV Station</h2>
-      <p class="phrase"><span class="fr">Les chaînes de télé et les radios gratuites, en direct, avec vos propres listes.</span><span class="en">Free TV channels and radio stations, live, with your own lists.</span></p>
-      <p class="meta"><span class="fr">Google TV · Chromecast</span><span class="en">Google TV · Chromecast</span> · <span class="version" data-app="tvstation"><span class="fr">Version 1.0.0 · 8 déc. 2026</span><span class="en">Version 1.0.0 · Dec 8, 2026</span></span></p>
-    </div>
-    <div class="actions">
-      <div class="boutons">
-        <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvstation-1.0.0/TVStation.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
-        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ts"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
-        <button class="plus" type="button" aria-expanded="false" aria-controls="detail-tvstation" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
-      </div>
-      <span class="compteur" data-app="tvstation"></span>
-    </div>
-  </div>
-  <div class="detail" id="detail-tvstation" inert><div class="detail-int"><div class="detail-pad">
-    
-    <div class="car" data-intervalle="5000">
-    <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TV Station / TV Station screenshots">
-      <figure><img src="images/tvstation/accueil-rangees.jpg" width="1280" height="720" alt="TV Station : chaînes rangées par catégorie, la TNT en premier">
-        <figcaption><span class="fr"><strong>Les rangées.</strong> Les chaînes rangées par catégorie, la TNT en premier dans l'ordre de ses numéros.</span><span class="en"><strong>Rows.</strong> Channels sorted by category, with French DTT channels first in channel-number order.</span></figcaption></figure>
-      <figure><img src="images/tvstation/accueil-grille.jpg" width="1280" height="720" loading="lazy" alt="TV Station : chaînes en grille">
-        <figcaption><span class="fr"><strong>La grille.</strong> Toutes les chaînes d'un coup d'œil, ou filtrées par catégorie.</span><span class="en"><strong>The grid.</strong> All channels at a glance, or filtered by category.</span></figcaption></figure>
-      <figure><img src="images/tvstation/lecture.jpg" width="1280" height="720" loading="lazy" alt="Lecture d'une chaîne avec la liste des chaînes à gauche">
-        <figcaption><span class="fr"><strong>En lecture.</strong> La liste des chaînes s'ouvre sur le côté ou en bandeau en bas, pour changer de chaîne sans quitter l'image.</span><span class="en"><strong>Watching.</strong> The channel list opens on the side or as a strip at the bottom, to switch channels without leaving the picture.</span></figcaption></figure>
-      <figure><img src="images/tvstation/decouvrir.jpg" width="1280" height="720" loading="lazy" alt="Découvrir : chaînes d'un autre pays, par catégorie">
-        <figcaption><span class="fr"><strong>Découvrir.</strong> Les chaînes gratuites du monde entier, par pays et par catégorie, à ajouter à vos favoris.</span><span class="en"><strong>Discover.</strong> Free channels from all over the world, by country and category, to add to your favourites.</span></figcaption></figure>
-      <figure><img src="images/tvstation/radio.jpg" width="1280" height="720" loading="lazy" alt="Écran d'une radio : nom de la station et barres animées">
-        <figcaption><span class="fr"><strong>Les radios.</strong> Le nom de la station, l'artiste et le titre en cours, avec des barres animées que l'on peut couper.</span><span class="en"><strong>Radio.</strong> The station name, the current artist and title, with animated bars that can be turned off.</span></figcaption></figure>
-      <figure><img src="images/tvstation/mes-listes.jpg" width="1280" height="720" loading="lazy" alt="Mes listes : listes de chaînes ajoutées">
-        <figcaption><span class="fr"><strong>Vos listes.</strong> Ajoutez vos propres listes de chaînes ou de radios au format M3U.</span><span class="en"><strong>Your lists.</strong> Add your own channel or radio lists in M3U format.</span></figcaption></figure>
-      <figure><img src="images/tvstation/ajout-qr.jpg" width="1280" height="720" loading="lazy" alt="Ajouter une liste : nom, adresse et QR code pour le téléphone">
-        <figcaption><span class="fr"><strong>Depuis le téléphone.</strong> Scannez le QR code pour envoyer l'adresse d'une liste à la TV, sans la taper à la télécommande.</span><span class="en"><strong>From your phone.</strong> Scan the QR code to send a list address to the TV, without typing it with the remote.</span></figcaption></figure>
-      <figure><img src="images/tvstation/reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages : affichage, lecture, chaînes, application">
-        <figcaption><span class="fr"><strong>Les réglages.</strong> Affichage, lecture, listes de chaînes et mises à jour, en français ou en anglais.</span><span class="en"><strong>Settings.</strong> Display, playback, channel lists and updates, in French or English.</span></figcaption></figure>
-    </div>
-    <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
-    <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
-    <div class="points-car"></div>
-  </div>
-    <p class="accroche">
-    <span class="fr">Les chaînes gratuites diffusées sur Internet, sur votre Google TV, sans compte et sans publicité ajoutée : la TNT en tête, vos favoris, les radios et les chaînes du monde entier.</span>
-    <span class="en">Free channels streamed over the internet, on your Google TV, with no account and no added ads: French DTT first, your favourites, radio and channels from all over the world.</span>
-  </p>
-    <p class="desc">
-        <span class="fr">TV Station lit les listes de chaînes au format M3U. Une liste publique (iptv-org) est incluse, réglable par langue ou par pays, et vous pouvez ajouter les vôtres en tapant leur adresse ou en l'envoyant depuis le téléphone avec le QR code. TV Station ne fournit aucune chaîne : elle lit seulement la liste publique incluse et celles que vous ajoutez.</span>
-        <span class="en">TV Station plays channel lists in M3U format. A public list (iptv-org) is included, set by language or country, and you can add your own by typing their address or sending it from your phone with the QR code. TV Station does not provide any channels: it only plays the included public list and the ones you add.</span>
-      </p>
-    <div class="points">
-        <span><span class="fr">Sans publicité</span><span class="en">No ads</span></span>
-        <span><span class="fr">Sans compte</span><span class="en">No account</span></span>
-        <span><span class="fr">Listes M3U</span><span class="en">M3U lists</span></span>
-        <span><span class="fr">QR code depuis le téléphone</span><span class="en">QR code from your phone</span></span>
-        <span><span class="fr">Favoris</span><span class="en">Favourites</span></span>
-        <span><span class="fr">Chaînes du monde</span><span class="en">Channels worldwide</span></span>
-        <span><span class="fr">Radios</span><span class="en">Radio</span></span>
-        <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
-      </div>
-    <details class="nouveautes" data-app="tvstation" hidden>
-      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-      <ul class="fr"></ul><ul class="en"></ul>
-    </details>
-  </div></div></div>
-</article>
-<article class="carte" id="autokit" data-app="autokit">
-  <div class="ligne">
-    <img class="ic" src="images/icone-autokit.png" alt="">
-    <div class="infos" role="button" tabindex="0" aria-expanded="false" aria-controls="detail-autokit">
-      <h2>AutoKit</h2>
-      <p class="phrase"><span class="fr">Un accueil à tuiles pour Android Auto, à l'arrêt, avec la TV et les radios en direct.</span><span class="en">A tile home screen for Android Auto, while parked, with live TV and radio.</span></p>
-      <p class="meta"><span class="fr">Android Auto · téléphone Android 15+</span><span class="en">Android Auto · Android 15+ phone</span> · <span class="version" data-app="autokit"><span class="fr">Version 2.0.0 · 9 déc. 2026</span><span class="en">Version 2.0.0 · Dec 9, 2026</span></span></p>
-    </div>
-    <div class="actions">
-      <div class="boutons">
-        <a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/autokit-2.0.0/AutoKit.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a>
-        <a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ak"><span class="fr">Comment installer</span><span class="en">How to install</span></a>
-        <button class="plus" type="button" aria-expanded="false" aria-controls="detail-autokit" aria-label="Détails / Details"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
-      </div>
-      <span class="compteur" data-app="autokit"></span>
-    </div>
-  </div>
-  <div class="detail" id="detail-autokit" inert><div class="detail-int"><div class="detail-pad">
-    
-    <div class="car" data-intervalle="5000">
-    <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures d'AutoKit / AutoKit screenshots">
-      <figure><img src="images/autokit-nuit.jpg" width="1280" height="720" alt="Accueil d'AutoKit dans Android Auto, en mode nuit : navigateur, stations, stationnement, dashcam, fichiers, TV">
-        <figcaption><span class="fr"><strong>Nuit.</strong> L'accueil d'AutoKit dans Android Auto : navigateur, stations, stationnement, dashcam, fichiers et TV. Les tuiles s'activent ou se coupent dans les réglages.</span><span class="en"><strong>Night.</strong> AutoKit's home screen in Android Auto: browser, fuel stations, parking, dashcam, files and TV. Tiles can be turned on or off in settings.</span></figcaption></figure>
+    <article class="carte" id="autokit" data-app="autokit" data-cat="auto phone">
+      <div class="fiche">
+        <div class="visuel">
+          <div class="car">
+            <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures d'AutoKit / AutoKit screenshots">
       <figure><img src="images/autokit-jour.jpg" width="1280" height="720" loading="lazy" alt="Accueil d'AutoKit dans Android Auto, en mode jour : navigateur, stations, Spritmonitor, stationnement, fichiers et TV">
-        <figcaption><span class="fr"><strong>Jour.</strong> Le thème suit le mode jour ou nuit d'Android Auto, ou celui du téléphone. Six tuiles au choix parmi huit : ici, Spritmonitor à la place de Dashcam.</span><span class="en"><strong>Day.</strong> The theme follows Android Auto's day or night mode, or the phone's. Six tiles out of eight: here, Spritmonitor instead of Dashcam.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Jour</strong></span><span class="en"><strong>Day</strong></span></figcaption></figure>
+      <figure><img src="images/autokit-nuit.jpg" width="1280" height="720" alt="Accueil d'AutoKit dans Android Auto, en mode nuit : navigateur, stations, stationnement, dashcam, fichiers, TV">
+        <figcaption><span class="fr"><strong>Nuit</strong></span><span class="en"><strong>Night</strong></span></figcaption></figure>
       <figure><img src="images/autokit-telephone.jpg" width="1280" height="720" loading="lazy" alt="AutoKit sur le téléphone, Réglages avec la pastille Android Auto, et AutoKit ouvert dans la voiture">
-        <figcaption><span class="fr"><strong>Téléphone.</strong> L'icône AutoKit du téléphone ouvre les Réglages et un navigateur. AutoKit reste ouvert dans la voiture, et les réglages s'y appliquent.</span><span class="en"><strong>Phone.</strong> The AutoKit icon on the phone opens Settings and a browser. AutoKit stays open in the car, and the settings apply there.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Téléphone</strong></span><span class="en"><strong>Phone</strong></span></figcaption></figure>
       <figure><img src="images/autokit-envoi.jpg" width="1280" height="720" loading="lazy" alt="Une page ouverte sur le téléphone puis envoyée dans la voiture avec le bouton voiture">
-        <figcaption><span class="fr"><strong>Envoyer.</strong> Cherchez une page sur le téléphone, puis le bouton voiture l'ouvre dans Android Auto. Les connexions faites sur le téléphone, avec vos mots de passe enregistrés, servent aussi dans la voiture.</span><span class="en"><strong>Send.</strong> Find a page on the phone, then the car button opens it in Android Auto. Sign-ins made on the phone, with your saved passwords, also work in the car.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Envoyer</strong></span><span class="en"><strong>Send</strong></span></figcaption></figure>
       <figure><img src="images/autokit-tv.jpg" width="1280" height="720" loading="lazy" alt="Grille des chaînes de la TV d'AutoKit, logos floutés">
-        <figcaption><span class="fr"><strong>TV.</strong> Chaînes gratuites d'iptv-org par langue ou par pays, vos listes M3U, favoris, Découvrir et radios. Glisser change de chaîne.</span><span class="en"><strong>TV.</strong> Free iptv-org channels by language or country, your M3U lists, favorites, Discover and radio. Swipe to change channel.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>TV</strong></span><span class="en"><strong>TV</strong></span></figcaption></figure>
       <figure><img src="images/autokit-radio.jpg" width="1280" height="720" loading="lazy" alt="Écran radio d'AutoKit : nom de la station, barres arc-en-ciel, titre et artiste">
-        <figcaption><span class="fr"><strong>Radio.</strong> Les barres suivent le vrai son ; titre et artiste quand la radio les envoie. Trois styles au choix.</span><span class="en"><strong>Radio.</strong> The bars follow the real sound; title and artist when the station sends them. Three styles to choose from.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Radio</strong></span><span class="en"><strong>Radio</strong></span></figcaption></figure>
       <figure><img src="images/autokit-bornes.jpg" width="1280" height="720" loading="lazy" alt="Écran Bornes d'AutoKit : bornes de 50 kW et plus triées par distance, avec les points libres, adresses floutées">
-        <figcaption><span class="fr"><strong>Bornes.</strong> Les bornes de recharge autour de vous, d'après la base nationale : puissance, prises, points libres quand l'opérateur les publie.</span><span class="en"><strong>Chargers.</strong> Charging stations around you, from the French national database: power, plugs, free points when the operator publishes them.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Bornes</strong></span><span class="en"><strong>Chargers</strong></span></figcaption></figure>
       <figure><img src="images/autokit-stations.jpg" width="1280" height="720" loading="lazy" alt="Écran Stations d'AutoKit : prix du SP98 autour de vous, du moins cher au plus cher, adresses floutées">
-        <figcaption><span class="fr"><strong>Stations.</strong> Les prix des carburants autour de vous, du moins cher au plus cher, avec l'écart de prix et l'itinéraire d'un appui.</span><span class="en"><strong>Fuel stations.</strong> Fuel prices around you, cheapest first, with the price gap and directions in one tap.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Stations</strong></span><span class="en"><strong>Fuel stations</strong></span></figcaption></figure>
       <figure><img src="images/autokit-stationnement.jpg" width="1280" height="720" loading="lazy" alt="Écran Stationnement d'AutoKit : plan avec la position de la voiture, adresse, itinéraire à pied et minuteur">
-        <figcaption><span class="fr"><strong>Stationnement.</strong> La position de la voiture se note seule à l'arrêt, et le minuteur prévient avant la fin du stationnement payé.</span><span class="en"><strong>Parking.</strong> The car's position is saved by itself when you stop, and the timer warns you before paid parking ends.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Stationnement</strong></span><span class="en"><strong>Parking</strong></span></figcaption></figure>
       <figure><img src="images/autokit-clavier.jpg" width="1280" height="720" loading="lazy" alt="Clavier AutoKit AZERTY sous la barre d'adresse du navigateur">
-        <figcaption><span class="fr"><strong>Clavier.</strong> Un clavier AutoKit, AZERTY ou QWERTY, au choix à la place de celui du téléphone.</span><span class="en"><strong>Keyboard.</strong> An AutoKit keyboard, AZERTY or QWERTY, to use instead of the phone's.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Clavier</strong></span><span class="en"><strong>Keyboard</strong></span></figcaption></figure>
       <figure><img src="images/autokit-reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages d'AutoKit, rubrique Général : interrupteurs des tuiles de l'accueil">
-        <figcaption><span class="fr"><strong>Réglages.</strong> Une rubrique par tuile ; celle d'une tuile coupée disparaît.</span><span class="en"><strong>Settings.</strong> One section per tile; a turned-off tile's section disappears.</span></figcaption></figure>
+        <figcaption><span class="fr"><strong>Réglages</strong></span><span class="en"><strong>Settings</strong></span></figcaption></figure>
     </div>
-    <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
-    <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
-    <div class="points-car"></div>
-  </div>
-    
-    <p class="desc">
-        <span class="fr">Un accueil à tuiles pour Android Auto, à l'arrêt : navigateur, stations, bornes de recharge, Spritmonitor, stationnement, dashcam, fichiers, TV et radios sur l'écran de la voiture ; en roulant, le son de la TV et des radios continue dans le mini-lecteur. Avec votre compte Spritmonitor, ajoutez vos pleins, dépenses et rappels depuis la voiture, et suivez votre consommation. Sur le téléphone, AutoKit ouvre ses réglages et un navigateur pour se connecter aux sites et envoyer une page dans la voiture, sans le fermer dans Android Auto. Dashcam testée avec une 70mai (A810) ; les autres modèles ne sont pas garantis. AutoKit n'est pas une application officielle de Spritmonitor.</span>
-        <span class="en">A tile home screen for Android Auto, while parked: browser, fuel stations, EV chargers, Spritmonitor, parking, dashcam, files, TV and radio on the car's screen; while driving, TV and radio sound keeps playing in the mini player. With your Spritmonitor account, add your fuel-ups, expenses and reminders from the car, and track your fuel consumption. On the phone, AutoKit opens its settings and a browser to sign in to sites and send a page to the car, without closing it in Android Auto. Dashcam tested with a 70mai (A810); other models are not guaranteed. AutoKit is not an official Spritmonitor app.</span>
+            <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
+            <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
+            <div class="points-car"></div>
+          </div>
+          <div class="actions">
+            <div class="boutons"><a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/autokit-2.3.0/AutoKit.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a><a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ak"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+            <button hidden class="plus" type="button" aria-expanded="false" aria-controls="detail-autokit"><span class="fr">Nouveautés</span><span class="en">What&rsquo;s new</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+            <span class="compteur" data-app="autokit"></span>
+          </div>
+        </div>
+        <div class="texte">
+          <div class="tete"><img class="ic" src="images/icone-autokit.png" alt=""><div class="infos"><h2>AutoKit</h2><div class="badges">
+                <span class="badge">Android Auto</span>
+                <span class="badge gris"><span class="fr">Android 15+</span><span class="en">Android 15+</span></span>
+                <span class="badge gris version" data-app="autokit"><span class="fr">Version 2.3.0 · 28 déc. 2026</span><span class="en">Version 2.3.0 · Dec 28, 2026</span></span>
+              </div></div></div>
+          <p class="desc">
+        <span class="fr">AutoKit ajoute à Android Auto un accueil à tuiles, à utiliser à l'arrêt. Choisissez jusqu'à six tuiles parmi huit :</span>
+        <span class="en">AutoKit adds a tile home screen to Android Auto, for use while parked. Choose up to six tiles out of eight:</span>
       </p>
-    <div class="points">
-        <span><span class="fr">À l'arrêt seulement</span><span class="en">Parked only</span></span>
-        <span><span class="fr">Navigateur</span><span class="en">Browser</span></span>
-        <span><span class="fr">Français et anglais</span><span class="en">French and English</span></span>
-        <span><span class="fr">Téléphone et voiture</span><span class="en">Phone and car</span></span>
-        <span>Dashcam</span>
-        <span><span class="fr">TV et radios</span><span class="en">TV and radio</span></span>
-        <span>Spritmonitor</span>
+          <ul class="presente">
+      <li><span class="fr"><strong>Navigateur</strong> : vos sites et vos favoris sur l'écran de la voiture.</span><span class="en"><strong>Browser</strong>: your sites and favorites on the car's screen.</span></li>
+      <li><span class="fr"><strong>Stations</strong> : les prix des carburants autour de vous, en France seulement.</span><span class="en"><strong>Fuel stations</strong>: fuel prices around you, in France only.</span></li>
+      <li><span class="fr"><strong>Spritmonitor</strong> : vos pleins, vos dépenses, vos rappels et votre consommation, avec votre compte.</span><span class="en"><strong>Spritmonitor</strong>: your fuel-ups, expenses, reminders and fuel consumption, with your account.</span></li>
+      <li><span class="fr"><strong>Stationnement</strong> : la place de votre voiture, l'itinéraire à pied et un minuteur.</span><span class="en"><strong>Parking</strong>: where your car is parked, walking directions and a timer.</span></li>
+      <li><span class="fr"><strong>Dashcam</strong> : l'image de votre caméra en direct. Testée avec une 70mai (A810) ; les autres modèles ne sont pas garantis.</span><span class="en"><strong>Dashcam</strong>: the live view from your camera. Tested with a 70mai (A810); other models are not guaranteed.</span></li>
+      <li><span class="fr"><strong>Fichiers</strong> : vos photos, vidéos, musiques et PDF.</span><span class="en"><strong>Files</strong>: your photos, videos, music and PDFs.</span></li>
+      <li><span class="fr"><strong>TV</strong> : la télévision et les radios en direct. En roulant, le son continue dans le mini-lecteur.</span><span class="en"><strong>TV</strong>: live TV and radio. While driving, the sound keeps playing in the mini player.</span></li>
+      <li><span class="fr"><strong>Bornes</strong> : les bornes de recharge proches, leur puissance et les points libres, en France seulement.</span><span class="en"><strong>Chargers</strong>: nearby EV chargers, their power and free points, in France only.</span></li>
+    </ul>
+          <p class="note-bas">
+        <span class="fr">Sur le téléphone, AutoKit sert à faire les réglages, à se connecter aux sites et à envoyer une page dans la voiture. AutoKit n'est pas une application officielle de Spritmonitor.</span>
+        <span class="en">On the phone, AutoKit is where you change the settings, sign in to sites and send a page to the car. AutoKit is not an official Spritmonitor app.</span>
+      </p>
+        </div>
       </div>
-    <details class="nouveautes" data-app="autokit" hidden>
-      <summary><h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
-      <ul class="fr"></ul><ul class="en"></ul>
-    </details>
-  </div></div></div>
-</article>
+      <div class="detail" id="detail-autokit" inert><div class="detail-int"><div class="detail-pad nouveautes" hidden>
+        <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+        <ul class="fr"></ul><ul class="en"></ul>
+      </div></div></div>
+    </article>
+    <article class="carte" id="tvlauncher" data-app="tvlauncher" data-cat="tv">
+      <div class="fiche">
+        <div class="visuel">
+          <div class="car">
+            <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TV Launcher / TV Launcher screenshots">
+      <figure><img src="images/tvlauncher/accueil.jpg" width="1280" height="720" alt="Accueil de TV Launcher : barre d'applis en bas, sur une photo de montagne en noir et blanc, avec la musique en cours dans la ligne d'infos">
+        <figcaption><span class="fr"><strong>L'accueil</strong></span><span class="en"><strong>Home</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/films.jpg" width="1280" height="720" loading="lazy" alt="Films : grille d'affiches, avec Grille, Liste et Vitrine, la recherche et le tri en haut">
+        <figcaption><span class="fr"><strong>Films</strong></span><span class="en"><strong>Films</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/series.jpg" width="1280" height="720" loading="lazy" alt="Séries : grille d'affiches, avec année, note, saisons et épisodes">
+        <figcaption><span class="fr"><strong>Séries</strong></span><span class="en"><strong>Series</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/page-serie.jpg" width="1280" height="720" loading="lazy" alt="Page d'une série : saisons en haut, épisodes dessous">
+        <figcaption><span class="fr"><strong>Page d'une série</strong></span><span class="en"><strong>Series page</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/menu-appui-long.jpg" width="1280" height="720" loading="lazy" alt="Menu d'un film : lire, marquer comme vu, infos, changer les images, changer les infos">
+        <figcaption><span class="fr"><strong>Appui long</strong></span><span class="en"><strong>Long press</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/infos-fiche.jpg" width="1280" height="720" loading="lazy" alt="Infos d'un film : phrase d'accroche, résumé, réalisateur">
+        <figcaption><span class="fr"><strong>Infos</strong></span><span class="en"><strong>Info</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/changer-images.jpg" width="1280" height="720" loading="lazy" alt="Changer les images : recherche TMDB, affiches et fanarts proposés">
+        <figcaption><span class="fr"><strong>Changer les images</strong></span><span class="en"><strong>Change images</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/changer-infos.jpg" width="1280" height="720" loading="lazy" alt="Changer les infos : aperçu de la fiche TMDB avant d'écrire le NFO">
+        <figcaption><span class="fr"><strong>Changer les infos</strong></span><span class="en"><strong>Change info</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/meteo.jpg" width="1280" height="720" loading="lazy" alt="Météo : température, ressenti et prévisions sur cinq jours">
+        <figcaption><span class="fr"><strong>Météo</strong></span><span class="en"><strong>Weather</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/menu-rapide.jpg" width="1280" height="720" loading="lazy" alt="Menu rapide : Wi-Fi, sortie audio, réglages de l'accueil, paramètres Google TV, éteindre">
+        <figcaption><span class="fr"><strong>Menu rapide</strong></span><span class="en"><strong>Quick menu</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages de l'accueil : disposition, barre, fond d'écran, applis, films et séries, lecture, synchro">
+        <figcaption><span class="fr"><strong>Réglages</strong></span><span class="en"><strong>Settings</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncher/reglages-video.jpg" width="1280" height="720" loading="lazy" alt="Réglages de la vidéo : langue audio, sortie son, sous-titres, sauts et flèches">
+        <figcaption><span class="fr"><strong>Vidéo</strong></span><span class="en"><strong>Video</strong></span></figcaption></figure>
+    </div>
+            <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
+            <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
+            <div class="points-car"></div>
+          </div>
+          <div class="actions">
+            <div class="boutons"><a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvlauncher-1.2.3/TVLauncher.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a><a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-tv"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+            <button hidden class="plus" type="button" aria-expanded="false" aria-controls="detail-tvlauncher"><span class="fr">Nouveautés</span><span class="en">What&rsquo;s new</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+            <span class="compteur" data-app="tvlauncher"></span>
+          </div>
+        </div>
+        <div class="texte">
+          <div class="tete"><img class="ic" src="images/icone-tvlauncher.png" alt=""><div class="infos"><h2>TV Launcher</h2><div class="badges">
+                <span class="badge">Google TV · Chromecast</span>
+                <span class="badge gris version" data-app="tvlauncher"><span class="fr">Version 1.2.3 · 8 déc. 2026</span><span class="en">Version 1.2.3 · Dec 8, 2026</span></span>
+              </div></div></div>
+          <p class="desc">
+        <span class="fr">TV Launcher remplace l'accueil de votre Google TV par un accueil sans publicité, avec vos films et vos séries.</span>
+        <span class="en">TV Launcher replaces your Google TV home screen with an ad-free one, with your films and series.</span>
+      </p>
+          <ul class="presente">
+      <li><span class="fr"><strong>Accueil</strong> : vos applis en barre ou en liste, l'heure, la météo et votre fond d'écran.</span><span class="en"><strong>Home</strong>: your apps as a bar or a list, the time, the weather and your wallpaper.</span></li>
+      <li><span class="fr"><strong>Films et séries</strong> : votre bibliothèque en affiches, lue sur un NAS ou une clé USB.</span><span class="en"><strong>Films and series</strong>: your library as posters, read from a NAS or a USB drive.</span></li>
+      <li><span class="fr"><strong>Lecteur</strong> : un lecteur vidéo intégré, basé sur le moteur VLC, avec choix de la langue et des sous-titres.</span><span class="en"><strong>Player</strong>: a built-in video player based on the VLC engine, with a choice of language and subtitles.</span></li>
+      <li><span class="fr"><strong>Fichiers</strong> : un explorateur pour votre NAS et vos clés USB.</span><span class="en"><strong>Files</strong>: a file browser for your NAS and USB drives.</span></li>
+      <li><span class="fr"><strong>Fiches</strong> : affiches, résumés et acteurs, à changer depuis TMDB.</span><span class="en"><strong>Info pages</strong>: posters, summaries and cast, which you can change from TMDB.</span></li>
+    </ul>
+          <p class="note-bas">
+        <span class="fr">Tout se pilote à la télécommande, au clavier ou à la manette. Son style s'inspire du thème Aeon Nox: SiLVO de Kodi.</span>
+        <span class="en">Everything works with a remote, a keyboard or a gamepad. Its style is inspired by the Aeon Nox: SiLVO theme for Kodi.</span>
+      </p><div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec la version Lite</span><span class="en">Compare with the Lite version</span></a></div>
+        </div>
+      </div>
+      <div class="detail" id="detail-tvlauncher" inert><div class="detail-int"><div class="detail-pad nouveautes" hidden>
+        <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+        <ul class="fr"></ul><ul class="en"></ul>
+      </div></div></div>
+    </article>
+    <article class="carte" id="tvlauncherlite" data-app="tvllite" data-cat="tv">
+      <div class="fiche">
+        <div class="visuel">
+          <div class="car">
+            <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TV Launcher Lite / TV Launcher Lite screenshots">
+      <figure><img src="images/tvlauncherlite/accueil-barre.jpg" width="1280" height="720" alt="TV Launcher Lite : barre d'applis au milieu de l'écran, avec la date et l'heure dans la ligne du haut">
+        <figcaption><span class="fr"><strong>La barre</strong></span><span class="en"><strong>The bar</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncherlite/accueil-liste.jpg" width="1280" height="720" loading="lazy" alt="TV Launcher Lite : liste verticale d'applis à gauche de l'écran">
+        <figcaption><span class="fr"><strong>La liste</strong></span><span class="en"><strong>The list</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncherlite/accueil-grille.jpg" width="1280" height="720" loading="lazy" alt="TV Launcher Lite : applis en grille de bannières, sous la ligne du haut">
+        <figcaption><span class="fr"><strong>La grille</strong></span><span class="en"><strong>The grid</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncherlite/reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages de l'accueil : disposition, couleur d'accent, sélection, bouton Accueil, bouton Éteindre">
+        <figcaption><span class="fr"><strong>Les réglages</strong></span><span class="en"><strong>Settings</strong></span></figcaption></figure>
+      <figure><img src="images/tvlauncherlite/reglages-disposition.jpg" width="1280" height="720" loading="lazy" alt="Choix de la disposition : barre horizontale, liste verticale ou grille">
+        <figcaption><span class="fr"><strong>Trois dispositions</strong></span><span class="en"><strong>Three layouts</strong></span></figcaption></figure>
+    </div>
+            <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
+            <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
+            <div class="points-car"></div>
+          </div>
+          <div class="actions">
+            <div class="boutons"><a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvllite-1.0.2/TVLauncherLite.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a><a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ll"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+            <button hidden class="plus" type="button" aria-expanded="false" aria-controls="detail-tvlauncherlite"><span class="fr">Nouveautés</span><span class="en">What&rsquo;s new</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+            <span class="compteur" data-app="tvllite"></span>
+          </div>
+        </div>
+        <div class="texte">
+          <div class="tete"><img class="ic" src="images/icone-tvlauncherlite.png" alt=""><div class="infos"><h2>TV Launcher Lite</h2><div class="badges">
+                <span class="badge">Google TV · Chromecast</span>
+                <span class="badge gris"><span class="fr">Hors ligne</span><span class="en">Offline</span></span>
+                <span class="badge gris version" data-app="tvllite"><span class="fr">Version 1.0.2 · 8 déc. 2026</span><span class="en">Version 1.0.2 · Dec 8, 2026</span></span>
+              </div></div></div>
+          <p class="desc">
+        <span class="fr">TV Launcher Lite reprend l'accueil de TV Launcher et rien d'autre. Elle n'a même pas l'autorisation d'accéder à Internet.</span>
+        <span class="en">TV Launcher Lite keeps TV Launcher's home screen and nothing else. It does not even have permission to access the internet.</span>
+      </p>
+          <ul class="presente">
+      <li><span class="fr"><strong>Trois dispositions</strong> : vos applis en barre, en liste ou en grille.</span><span class="en"><strong>Three layouts</strong>: your apps as a bar, a list or a grid.</span></li>
+      <li><span class="fr"><strong>Fond d'écran</strong> : une couleur, un dégradé ou une photo de la TV ou d'une clé USB.</span><span class="en"><strong>Wallpaper</strong>: a colour, a gradient or a photo from the TV or a USB drive.</span></li>
+      <li><span class="fr"><strong>Rangement</strong> : masquez vos applis, rangez-les ou mettez-les dans des dossiers.</span><span class="en"><strong>Sorting</strong>: hide your apps, reorder them or put them in folders.</span></li>
+      <li><span class="fr"><strong>Musique en cours</strong> : le titre écouté s'affiche sur l'accueil.</span><span class="en"><strong>Now playing</strong>: the current track shows on the home screen.</span></li>
+    </ul>
+          <p class="note-bas">
+        <span class="fr">Pas de films, pas de lecteur et pas de météo : pour cela, prenez TV Launcher. Les réglages restent sur la TV.</span>
+        <span class="en">No films, no player and no weather: for those, choose TV Launcher. Settings stay on the TV.</span>
+      </p><div class="liens"><a href="#comparatif" data-ouvre="comparatif"><span class="fr">Comparer avec TV Launcher</span><span class="en">Compare with TV Launcher</span></a></div>
+        </div>
+      </div>
+      <div class="detail" id="detail-tvlauncherlite" inert><div class="detail-int"><div class="detail-pad nouveautes" hidden>
+        <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+        <ul class="fr"></ul><ul class="en"></ul>
+      </div></div></div>
+    </article>
+    <article class="carte" id="tvmate" data-app="tvmate" data-cat="phone">
+      <div class="fiche">
+        <div class="visuel">
+          <div class="car">
+            <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TVMate / TVMate screenshots">
+      <figure><img src="images/tvmate-liste.jpg" width="1280" height="720" alt="TVMate : la liste des films et des séries, avec ce qui manque à chacun">
+        <figcaption><span class="fr"><strong>La liste</strong></span><span class="en"><strong>The list</strong></span></figcaption></figure>
+      <figure><img src="images/tvmate-images.jpg" width="1280" height="720" loading="lazy" alt="TVMate : choisir une pochette ou un fanart parmi les propositions de TMDB">
+        <figcaption><span class="fr"><strong>Pochette et fanart</strong></span><span class="en"><strong>Poster and fanart</strong></span></figcaption></figure>
+      <figure><img src="images/tvmate-nfo.jpg" width="1280" height="720" loading="lazy" alt="TVMate : la fiche NFO d'un film, en cases à remplir ou à corriger">
+        <figcaption><span class="fr"><strong>La fiche NFO</strong></span><span class="en"><strong>The NFO file</strong></span></figcaption></figure>
+      <figure><img src="images/tvmate-reglages.jpg" width="1280" height="720" loading="lazy" alt="TVMate : les réglages de TV Launcher, modifiés depuis le téléphone">
+        <figcaption><span class="fr"><strong>Les réglages de TV Launcher</strong></span><span class="en"><strong>TV Launcher settings</strong></span></figcaption></figure>
+      <figure><img src="images/tvmate-reglages2.jpg" width="1280" height="720" loading="lazy" alt="TVMate : réglages de la bibliothèque, du lecteur et du fond d'écran de TV Launcher">
+        <figcaption><span class="fr"><strong>Bibliothèque, lecteur, fond d'écran</strong></span><span class="en"><strong>Library, player, wallpaper</strong></span></figcaption></figure>
+    </div>
+            <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
+            <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
+            <div class="points-car"></div>
+          </div>
+          <div class="actions">
+            <div class="boutons"><a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvmate-1.0.4/TVMate.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a><a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-tm"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+            <button hidden class="plus" type="button" aria-expanded="false" aria-controls="detail-tvmate"><span class="fr">Nouveautés</span><span class="en">What&rsquo;s new</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+            <span class="compteur" data-app="tvmate"></span>
+          </div>
+        </div>
+        <div class="texte">
+          <div class="tete"><img class="ic" src="images/icone-tvmate.png" alt=""><div class="infos"><h2>TVMate</h2><div class="badges">
+                <span class="badge"><span class="fr">Téléphone Android 8+</span><span class="en">Android 8+ phone</span></span>
+                <span class="badge gris version" data-app="tvmate"><span class="fr">Version 1.0.4 · 5 déc. 2026</span><span class="en">Version 1.0.4 · Dec 5, 2026</span></span>
+              </div></div></div>
+          <p class="desc">
+        <span class="fr">TVMate gère depuis votre téléphone les films et les séries affichés par TV Launcher.</span>
+        <span class="en">TVMate lets you manage, from your phone, the films and series shown by TV Launcher.</span>
+      </p>
+          <ul class="presente">
+      <li><span class="fr"><strong>Bibliothèque</strong> : vos films et séries, avec ce qui manque à chacun.</span><span class="en"><strong>Library</strong>: your films and series, with what each one is missing.</span></li>
+      <li><span class="fr"><strong>Images</strong> : choisissez les pochettes et les fanarts sur TMDB, avec une clé gratuite.</span><span class="en"><strong>Images</strong>: choose posters and fanart on TMDB, with a free key.</span></li>
+      <li><span class="fr"><strong>Fiches</strong> : titre, résumé, genres et acteurs, remplis depuis TMDB.</span><span class="en"><strong>Info files</strong>: title, summary, genres and cast, filled in from TMDB.</span></li>
+      <li><span class="fr"><strong>Réglages à distance</strong> : réglez TV Launcher depuis le téléphone, même quand la TV est éteinte.</span><span class="en"><strong>Remote settings</strong>: change TV Launcher settings from the phone, even when the TV is off.</span></li>
+    </ul>
+          <p class="note-bas">
+        <span class="fr">TVMate se connecte au même partage réseau que TV Launcher. Rien n'est remplacé sans votre confirmation. Elle ne fonctionne pas avec TV Launcher Lite.</span>
+        <span class="en">TVMate connects to the same network share as TV Launcher. Nothing is replaced without your confirmation. It does not work with TV Launcher Lite.</span>
+      </p>
+        </div>
+      </div>
+      <div class="detail" id="detail-tvmate" inert><div class="detail-int"><div class="detail-pad nouveautes" hidden>
+        <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+        <ul class="fr"></ul><ul class="en"></ul>
+      </div></div></div>
+    </article>
+    <article class="carte" id="tvstation" data-app="tvstation" data-cat="tv">
+      <div class="fiche">
+        <div class="visuel">
+          <div class="car">
+            <div class="piste" tabindex="0" role="region" aria-roledescription="carrousel" aria-label="Captures de TV Station / TV Station screenshots">
+      <figure><img src="images/tvstation/accueil-rangees.jpg" width="1280" height="720" alt="TV Station : chaînes rangées par catégorie, la TNT en premier">
+        <figcaption><span class="fr"><strong>Les rangées</strong></span><span class="en"><strong>Rows</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/accueil-grille.jpg" width="1280" height="720" loading="lazy" alt="TV Station : chaînes en grille">
+        <figcaption><span class="fr"><strong>La grille</strong></span><span class="en"><strong>The grid</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/lecture.jpg" width="1280" height="720" loading="lazy" alt="Lecture d'une chaîne avec la liste des chaînes à gauche">
+        <figcaption><span class="fr"><strong>En lecture</strong></span><span class="en"><strong>Watching</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/decouvrir.jpg" width="1280" height="720" loading="lazy" alt="Découvrir : chaînes d'un autre pays, par catégorie">
+        <figcaption><span class="fr"><strong>Découvrir</strong></span><span class="en"><strong>Discover</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/radio.jpg" width="1280" height="720" loading="lazy" alt="Écran d'une radio : nom de la station et barres animées">
+        <figcaption><span class="fr"><strong>Les radios</strong></span><span class="en"><strong>Radio</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/mes-listes.jpg" width="1280" height="720" loading="lazy" alt="Mes listes : listes de chaînes ajoutées">
+        <figcaption><span class="fr"><strong>Vos listes</strong></span><span class="en"><strong>Your lists</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/ajout-qr.jpg" width="1280" height="720" loading="lazy" alt="Ajouter une liste : nom, adresse et QR code pour le téléphone">
+        <figcaption><span class="fr"><strong>Depuis le téléphone</strong></span><span class="en"><strong>From your phone</strong></span></figcaption></figure>
+      <figure><img src="images/tvstation/reglages.jpg" width="1280" height="720" loading="lazy" alt="Réglages : affichage, lecture, chaînes, application">
+        <figcaption><span class="fr"><strong>Les réglages</strong></span><span class="en"><strong>Settings</strong></span></figcaption></figure>
+    </div>
+            <button class="fleche g" type="button" aria-label="Précédente / Previous">‹</button>
+            <button class="fleche d" type="button" aria-label="Suivante / Next">›</button>
+            <div class="points-car"></div>
+          </div>
+          <div class="actions">
+            <div class="boutons"><a class="btn telecharger" href="https://github.com/itKyp-apps/itkyp-apps.github.io/releases/download/tvstation-1.0.0/TVStation.apk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg><span class="fr">Télécharger</span><span class="en">Download</span></a><a class="btn second" href="#installer" data-ouvre="installer" data-onglet="ong-ts"><span class="fr">Comment installer</span><span class="en">How to install</span></a></div>
+            <button hidden class="plus" type="button" aria-expanded="false" aria-controls="detail-tvstation"><span class="fr">Nouveautés</span><span class="en">What&rsquo;s new</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+            <span class="compteur" data-app="tvstation"></span>
+          </div>
+        </div>
+        <div class="texte">
+          <div class="tete"><img class="ic" src="images/icone-tvstation.png" alt=""><div class="infos"><h2>TV Station</h2><div class="badges">
+                <span class="badge">Google TV · Chromecast</span>
+                <span class="badge gris version" data-app="tvstation"><span class="fr">Version 1.0.0 · 8 déc. 2026</span><span class="en">Version 1.0.0 · Dec 8, 2026</span></span>
+              </div></div></div>
+          <p class="desc">
+        <span class="fr">TV Station diffuse sur votre Google TV les chaînes et les radios gratuites d'Internet, sans compte et sans publicité ajoutée.</span>
+        <span class="en">TV Station plays free internet TV channels and radio on your Google TV, with no account and no added ads.</span>
+      </p>
+          <ul class="presente">
+      <li><span class="fr"><strong>Chaînes</strong> : la TNT en premier, puis les autres, en rangées ou en grille.</span><span class="en"><strong>Channels</strong>: French DTT channels first, then the others, in rows or as a grid.</span></li>
+      <li><span class="fr"><strong>Découvrir</strong> : les chaînes gratuites du monde entier, par pays et par catégorie.</span><span class="en"><strong>Discover</strong>: free channels from around the world, by country and category.</span></li>
+      <li><span class="fr"><strong>Radios</strong> : la station, l'artiste et le titre en cours.</span><span class="en"><strong>Radio</strong>: the station, the artist and the current track.</span></li>
+      <li><span class="fr"><strong>Favoris</strong> : vos chaînes préférées, réunies au même endroit.</span><span class="en"><strong>Favorites</strong>: your favorite channels, all in one place.</span></li>
+      <li><span class="fr"><strong>Vos listes</strong> : ajoutez des listes M3U, à la télécommande ou avec le QR code depuis le téléphone.</span><span class="en"><strong>Your lists</strong>: add M3U lists, with the remote or with the QR code from your phone.</span></li>
+    </ul>
+          <p class="note-bas">
+        <span class="fr">TV Station ne fournit aucune chaîne : elle lit la liste publique incluse (iptv-org) et celles que vous ajoutez.</span>
+        <span class="en">TV Station does not provide any channels: it plays the included public list (iptv-org) and the ones you add.</span>
+      </p>
+        </div>
+      </div>
+      <div class="detail" id="detail-tvstation" inert><div class="detail-int"><div class="detail-pad nouveautes" hidden>
+        <h3><span class="fr">Nouveautés de la version <b class="num"></b></span><span class="en">What's new in version <b class="num"></b></span></h3>
+        <ul class="fr"></ul><ul class="en"></ul>
+      </div></div></div>
+    </article>
   </div>
 
-  <section class="carte bloc" id="comparatif">
-    <button type="button" class="bloc-titre" aria-expanded="false" aria-controls="contenu-comparatif"><span><span class="fr">TV Launcher ou TV Launcher Lite ?</span><span class="en">TV Launcher or TV Launcher Lite?</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-    <div class="detail" id="contenu-comparatif" inert><div class="detail-int"><div class="detail-pad contenu"><p>
+  <section class="section-bloc" id="comparatif">
+    <h2><span class="fr">TV Launcher ou TV Launcher Lite ?</span><span class="en">TV Launcher or TV Launcher Lite?</span></h2>
+    <p>
     <span class="fr">TV Launcher fait tout : accueil, films et séries, fichiers, lecteur. TV Launcher Lite ne garde que l'accueil, sans aucune connexion à Internet. Les deux peuvent être installés sur la même TV.</span>
     <span class="en">TV Launcher does it all: home screen, films and series, files, player. TV Launcher Lite keeps only the home screen, with no internet connection at all. Both can be installed on the same TV.</span>
   </p>
-  <div class="tableau">
-    <table>
+    <div class="tableau-wrap"><table>
       <thead><tr><th></th><th>TV Launcher</th><th>TV Launcher Lite</th></tr></thead>
       <tbody>
-        <tr><th><span class="fr">Applis en barre, liste ou grille</span><span class="en">Apps as bar, list or grid</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td></tr>
-        <tr><th><span class="fr">Fond d'écran : photo, dégradé, couleur unie</span><span class="en">Wallpaper: photo, gradient, solid colour</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td></tr>
-        <tr><th><span class="fr">Musique en cours, date et heure</span><span class="en">Now playing, date and time</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td></tr>
-        <tr><th><span class="fr">Télécommande, clavier ou manette</span><span class="en">Remote, keyboard or gamepad</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td></tr>
-        <tr><th><span class="fr">Bouton Accueil et menu Éteindre</span><span class="en">Home button and power menu</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td></tr>
-        <tr><th><span class="fr">Météo et prévisions sur cinq jours</span><span class="en">Weather and five-day forecast</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="non"><span class="fr">Non</span><span class="en">No</span></td></tr>
-        <tr><th><span class="fr">Bibliothèque de films et séries, fiches NFO</span><span class="en">Film and series library, NFO files</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="non"><span class="fr">Non</span><span class="en">No</span></td></tr>
-        <tr><th><span class="fr">Lecteur vidéo intégré (moteur VLC)</span><span class="en">Built-in video player (VLC engine)</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="non"><span class="fr">Non</span><span class="en">No</span></td></tr>
-        <tr><th><span class="fr">Explorateur de fichiers (NAS, clé USB)</span><span class="en">File explorer (NAS, USB drive)</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="non"><span class="fr">Non</span><span class="en">No</span></td></tr>
-        <tr><th><span class="fr">Réglages synchronisés entre plusieurs TV</span><span class="en">Settings synced between several TVs</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="non"><span class="fr">Non</span><span class="en">No</span></td></tr>
-        <tr><th><span class="fr">Copilote TVMate sur téléphone</span><span class="en">TVMate phone copilot</span></th><td class="oui"><span class="fr">Oui</span><span class="en">Yes</span></td><td class="non"><span class="fr">Non</span><span class="en">No</span></td></tr>
-        <tr><th><span class="fr">Accès à Internet</span><span class="en">Internet access</span></th><td class="neutre"><span class="fr">Oui : météo, images, mises à jour</span><span class="en">Yes: weather, images, updates</span></td><td class="oui"><span class="fr">Aucun</span><span class="en">None</span></td></tr>
-        <tr><th><span class="fr">Taille de l'appli</span><span class="en">App size</span></th><td class="neutre"><span class="fr">51 Mo</span><span class="en">51 MB</span></td><td class="oui"><span class="fr">2 Mo</span><span class="en">2 MB</span></td></tr>
-        <tr><th><span class="fr">Mémoire utilisée*</span><span class="en">Memory used*</span></th><td class="neutre"><span class="fr">environ 130 Mo</span><span class="en">about 130 MB</span></td><td class="oui"><span class="fr">45 Mo<small>85 Mo au maximum, avec une photo en fond</small></span><span class="en">45 MB<small>85 MB at most, with a photo wallpaper</small></span></td></tr>
-        <tr><th><span class="fr">Langues</span><span class="en">Languages</span></th><td class="oui"><span class="fr">Français et anglais</span><span class="en">French and English</span></td><td class="oui"><span class="fr">Français et anglais</span><span class="en">French and English</span></td></tr>
+        <tr><th><span class="fr">Applis en barre, liste ou grille</span><span class="en">Apps as bar, list or grid</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td></tr>
+        <tr><th><span class="fr">Fond d'écran : photo, dégradé, couleur unie</span><span class="en">Wallpaper: photo, gradient, solid colour</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td></tr>
+        <tr><th><span class="fr">Musique en cours, date et heure</span><span class="en">Now playing, date and time</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td></tr>
+        <tr><th><span class="fr">Télécommande, clavier ou manette</span><span class="en">Remote, keyboard or gamepad</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td></tr>
+        <tr><th><span class="fr">Bouton Accueil et menu Éteindre</span><span class="en">Home button and power menu</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td></tr>
+        <tr><th><span class="fr">Météo et prévisions sur cinq jours</span><span class="en">Weather and five-day forecast</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill non"><span class="fr">Non</span><span class="en">No</span></span></td></tr>
+        <tr><th><span class="fr">Bibliothèque de films et séries, fiches NFO</span><span class="en">Film and series library, NFO files</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill non"><span class="fr">Non</span><span class="en">No</span></span></td></tr>
+        <tr><th><span class="fr">Lecteur vidéo intégré (moteur VLC)</span><span class="en">Built-in video player (VLC engine)</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill non"><span class="fr">Non</span><span class="en">No</span></span></td></tr>
+        <tr><th><span class="fr">Explorateur de fichiers (NAS, clé USB)</span><span class="en">File explorer (NAS, USB drive)</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill non"><span class="fr">Non</span><span class="en">No</span></span></td></tr>
+        <tr><th><span class="fr">Réglages synchronisés entre plusieurs TV</span><span class="en">Settings synced between several TVs</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill non"><span class="fr">Non</span><span class="en">No</span></span></td></tr>
+        <tr><th><span class="fr">Copilote TVMate sur téléphone</span><span class="en">TVMate phone copilot</span></th><td><span class="pill oui"><span class="fr">Oui</span><span class="en">Yes</span></span></td><td><span class="pill non"><span class="fr">Non</span><span class="en">No</span></span></td></tr>
+        <tr><th><span class="fr">Accès à Internet</span><span class="en">Internet access</span></th><td><span class="fr">Oui : météo, images, mises à jour</span><span class="en">Yes: weather, images, updates</span></td><td><span class="pill oui"><span class="fr">Aucun</span><span class="en">None</span></span></td></tr>
+        <tr><th><span class="fr">Taille de l'appli</span><span class="en">App size</span></th><td><span class="fr">51 Mo</span><span class="en">51 MB</span></td><td><span class="pill oui"><span class="fr">2 Mo</span><span class="en">2 MB</span></span></td></tr>
+        <tr><th><span class="fr">Mémoire utilisée*</span><span class="en">Memory used*</span></th><td><span class="fr">environ 130 Mo</span><span class="en">about 130 MB</span></td><td><span class="pill oui"><span class="fr">45 Mo</span><span class="en">45 MB</span></span><small class="fr">85 Mo au maximum, avec une photo en fond</small><small class="en">85 MB at most, with a photo wallpaper</small></td></tr>
+        <tr><th><span class="fr">Langues</span><span class="en">Languages</span></th><td><span class="pill oui"><span class="fr">Français et anglais</span><span class="en">French and English</span></span></td><td><span class="pill oui"><span class="fr">Français et anglais</span><span class="en">French and English</span></span></td></tr>
       </tbody>
-    </table>
-  </div>
-  <p class="note-tableau"><span class="fr">* Mesuré sur un Chromecast avec Google TV HD, un fond d'écran affiché : à titre indicatif. À titre de comparaison, l'accueil Google TV d'origine occupe environ 170 Mo, services compris.</span><span class="en">* Measured on a Chromecast with Google TV HD with a wallpaper shown: indicative only. For comparison, the original Google TV home screen uses about 170 MB, services included.</span></p></div></div></div>
+    </table></div>
+    <p class="note-tableau"><span class="fr">* Mesuré sur un Chromecast avec Google TV HD, un fond d'écran affiché : à titre indicatif. À titre de comparaison, l'accueil Google TV d'origine occupe environ 170 Mo, services compris.</span><span class="en">* Measured on a Chromecast with Google TV HD with a wallpaper shown: indicative only. For comparison, the original Google TV home screen uses about 170 MB, services included.</span></p>
   </section>
 
-  <section class="carte bloc" id="installer">
-    <button type="button" class="bloc-titre" aria-expanded="false" aria-controls="contenu-installer"><span><span class="fr">Installer</span><span class="en">Install</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-    <div class="detail" id="contenu-installer" inert><div class="detail-int"><div class="detail-pad contenu">
+  <section class="section-bloc" id="installer">
+    <h2><span class="fr">Installer</span><span class="en">Install</span></h2>
+    
     
     <p>
       <span class="fr">Les applis ne passent pas par le Play Store : Android demande une autorisation la première fois. Une nouvelle version s'installe de la même façon, par-dessus l'ancienne, sans rien perdre.</span>
       <span class="en">The apps are not on the Play Store: Android asks for a permission the first time. A new version installs the same way, over the old one, without losing anything.</span>
     </p>
-    <div class="onglets" role="tablist">
-      <button role="tab" aria-selected="true" aria-controls="inst-tv" id="ong-tv"><img src="images/icone-tvlauncher.png" alt="">TV Launcher</button>
-      <button role="tab" aria-selected="false" aria-controls="inst-ll" id="ong-ll"><img src="images/icone-tvlauncherlite.png" alt="">TV Launcher Lite</button>
-      <button role="tab" aria-selected="false" aria-controls="inst-tm" id="ong-tm"><img src="images/icone-tvmate.png" alt="">TVMate</button>
-      <button role="tab" aria-selected="false" aria-controls="inst-ts" id="ong-ts"><img src="images/icone-tvstation.png" alt="">TV Station</button>
-      <button role="tab" aria-selected="false" aria-controls="inst-ak" id="ong-ak"><img src="images/icone-autokit.png" alt="">AutoKit</button>
-    </div>
-
-    <div class="etape" role="tabpanel" id="inst-tv" aria-labelledby="ong-tv">
-      <p class="besoin"><span class="fr">Google TV ou Chromecast avec Google TV. Aucun PC nécessaire pour l'essayer ; un PC est utile une seule fois pour en faire l'accueil.</span><span class="en">Google TV or Chromecast with Google TV. No PC needed to try it; a PC helps once, to make it your home screen.</span></p>
-      <ol>
-        <li><div><span class="fr">Sur la TV, installez l'appli Downloader depuis le Play Store, ouvrez-la et tapez le code <strong>3615698</strong> (ou l'adresse itkyp-apps.github.io), puis Télécharger sur la carte TV Launcher.</span><span class="en">On the TV, install the Downloader app from the Play Store, open it and type the code <strong>3615698</strong> (or the address itkyp-apps.github.io), then press Download on the TV Launcher card.</span></div></li>
-        <li><div><span class="fr">Autorisez Downloader à installer des applis quand la TV le demande, puis Installer. TV Launcher apparaît dans la liste des applis : vous pouvez déjà l'essayer. Il peut rester à côté de TV Launcher Lite.</span><span class="en">Allow Downloader to install apps when the TV asks, then Install. TV Launcher shows up in the app list: you can already try it. It can sit next to TV Launcher Lite.</span></div></li>
-        <li><div><span class="fr">Pour qu'il remplace l'accueil Google, désactivez l'accueil Google depuis un PC, en ADB (débogage activé dans les options pour les développeurs de la TV), puis choisissez « Bouton Accueil : TV Launcher » dans ses réglages et autorisez l'accessibilité :</span><span class="en">To make it replace the Google home screen, disable the Google home from a PC, using ADB (debugging enabled in the TV's developer options), then choose "Home button: TV Launcher" in its settings and allow accessibility:</span>
-<pre>adb shell pm disable-user --user 0 com.google.android.apps.tv.launcherx
-adb shell pm disable-user --user 0 com.google.android.tungsten.setupwraith</pre></div></li>
-        <li><div><span class="fr">Pour la musique en cours, autorisez l'accès aux notifications quand l'appli le propose. L'accessibilité sert seulement au bouton Accueil et au menu Éteindre : rien de ce qui s'affiche n'est lu. Revenir à l'accueil Google :</span><span class="en">For the now-playing line, allow notification access when the app offers it. Accessibility is only used for the Home button and the power menu: nothing on screen is read. Go back to the Google home screen:</span>
-<pre>adb shell pm enable com.google.android.apps.tv.launcherx
-adb shell pm enable com.google.android.tungsten.setupwraith</pre></div></li>
-      </ol>
-    </div>
-
-    <div class="etape" role="tabpanel" id="inst-ll" aria-labelledby="ong-ll" hidden>
-      <p class="besoin"><span class="fr">Google TV ou Chromecast avec Google TV. Aucun PC nécessaire pour l'essayer ; un PC est utile une seule fois pour en faire l'accueil.</span><span class="en">Google TV or Chromecast with Google TV. No PC needed to try it; a PC helps once, to make it your home screen.</span></p>
-      <ol>
-        <li><div><span class="fr">Sur la TV, installez l'appli Downloader depuis le Play Store, ouvrez-la et tapez le code <strong>3615698</strong> (ou l'adresse itkyp-apps.github.io), puis Télécharger sur la carte TV Launcher Lite.</span><span class="en">On the TV, install the Downloader app from the Play Store, open it and type the code <strong>3615698</strong> (or the address itkyp-apps.github.io), then press Download on the TV Launcher Lite card.</span></div></li>
-        <li><div><span class="fr">Autorisez Downloader à installer des applis quand la TV le demande, puis Installer. TV Launcher Lite apparaît dans la liste des applis : vous pouvez déjà l'essayer. Il peut rester à côté de TV Launcher.</span><span class="en">Allow Downloader to install apps when the TV asks, then Install. TV Launcher Lite shows up in the app list: you can already try it. It can sit next to TV Launcher.</span></div></li>
-        <li><div><span class="fr">Pour qu'il remplace l'accueil Google, désactivez l'accueil Google depuis un PC, en ADB (débogage activé dans les options pour les développeurs de la TV), puis choisissez « Bouton Accueil : TV Launcher Lite » dans ses réglages et autorisez l'accessibilité :</span><span class="en">To make it replace the Google home screen, disable the Google home from a PC, using ADB (debugging enabled in the TV's developer options), then choose "Home button: TV Launcher Lite" in its settings and allow accessibility:</span>
-<pre>adb shell pm disable-user --user 0 com.google.android.apps.tv.launcherx
-adb shell pm disable-user --user 0 com.google.android.tungsten.setupwraith</pre></div></li>
-        <li><div><span class="fr">Pour la musique en cours, autorisez l'accès aux notifications quand l'appli le propose. L'accessibilité sert seulement au bouton Accueil et au menu Éteindre : rien de ce qui s'affiche n'est lu. Revenir à l'accueil Google :</span><span class="en">For the now-playing line, allow notification access when the app offers it. Accessibility is only used for the Home button and the power menu: nothing on screen is read. Go back to the Google home screen:</span>
-<pre>adb shell pm enable com.google.android.apps.tv.launcherx
-adb shell pm enable com.google.android.tungsten.setupwraith</pre></div></li>
-      </ol>
-    </div>
-
-    <div class="etape" role="tabpanel" id="inst-tm" aria-labelledby="ong-tm" hidden>
-      <p class="besoin"><span class="fr">Téléphone Android 8 ou plus, sur le même réseau que le partage où sont vos films et séries. TV Launcher n'est pas nécessaire pour l'utiliser, mais c'est lui qui affiche les images et les fiches.</span><span class="en">Android 8 or later phone, on the same network as the share where your films and series are. TV Launcher is not required to use it, but it is what shows the images and info files.</span></p>
-      <ol>
-        <li><div><span class="fr">Sur le téléphone, téléchargez le fichier depuis la carte TVMate, ouvrez-le et autorisez l'installation la première fois.</span><span class="en">On the phone, download the file from the TVMate card, open it and allow the installation the first time.</span></div></li>
-        <li><div><span class="fr">Au premier lancement, choisissez votre serveur : TVMate cherche les appareils de votre réseau. Connectez-vous avec un compte ou en invité, puis choisissez le partage et les dossiers de vos films et de vos séries.</span><span class="en">On first launch, choose your server: TVMate looks for the devices on your network. Sign in with an account or as a guest, then choose the share and the folders of your films and series.</span></div></li>
-        <li><div><span class="fr">Saisissez votre clé TMDB. Elle est gratuite : elle se demande sur themoviedb.org, dans les réglages de votre compte, rubrique API. Elle reste dans le téléphone et n'est envoyée qu'à TMDB.</span><span class="en">Enter your TMDB key. It is free: request it on themoviedb.org, in your account settings, API section. It stays on the phone and is only sent to TMDB.</span></div></li>
-        <li><div><span class="fr">Un appui sur un film ou une série ouvre sa fiche ; le crayon permet de changer sa pochette, son fanart ou son NFO. L'icône de TV, en haut, ouvre les réglages de TV Launcher : ils ne s'appliquent pas instantanément, chaque TV les prend à son retour sur l'accueil.</span><span class="en">Tapping a film or series opens its details; the pencil lets you change its poster, fanart or NFO file. The TV icon at the top opens the TV Launcher settings: they are not applied instantly, each TV picks them up when it returns to the home screen.</span></div></li>
-      </ol>
-    </div>
-
-    <div class="etape" role="tabpanel" id="inst-ts" aria-labelledby="ong-ts" hidden>
-      <p class="besoin"><span class="fr">Google TV ou Chromecast avec Google TV. Aucun PC nécessaire.</span><span class="en">Google TV or Chromecast with Google TV. No PC needed.</span></p>
-      <ol>
-        <li><div><span class="fr">Sur la TV, installez l'appli Downloader depuis le Play Store, ouvrez-la et tapez le code <strong>3615698</strong> (ou l'adresse itkyp-apps.github.io), puis Télécharger sur la carte TV Station.</span><span class="en">On the TV, install the Downloader app from the Play Store, open it and type the code <strong>3615698</strong> (or the address itkyp-apps.github.io), then press Download on the TV Station card.</span></div></li>
-        <li><div><span class="fr">Autorisez Downloader à installer des applis quand la TV le demande, puis Installer.</span><span class="en">Allow Downloader to install apps when the TV asks, then Install.</span></div></li>
-        <li><div><span class="fr">TV Station apparaît dans la liste des applis. Les chaînes de la liste incluse s'affichent tout de suite ; pour ajouter une liste, allez dans Réglages, Chaînes, Mes listes, et scannez le QR code avec votre téléphone.</span><span class="en">TV Station shows up in the app list. The channels of the included list appear straight away; to add a list, go to Settings, Channels, My lists, and scan the QR code with your phone.</span></div></li>
-      </ol>
-    </div>
-
-    <div class="etape" role="tabpanel" id="inst-ak" aria-labelledby="ong-ak" hidden>
+    
+    <div class="onglets" role="tablist"><button role="tab" aria-selected="true" aria-controls="inst-ak" id="ong-ak"><img src="images/icone-autokit.png" alt="">AutoKit</button>
+<button role="tab" aria-selected="false" aria-controls="inst-tv" id="ong-tv"><img src="images/icone-tvlauncher.png" alt="">TV Launcher</button>
+<button role="tab" aria-selected="false" aria-controls="inst-ll" id="ong-ll"><img src="images/icone-tvlauncherlite.png" alt="">TV Launcher Lite</button>
+<button role="tab" aria-selected="false" aria-controls="inst-tm" id="ong-tm"><img src="images/icone-tvmate.png" alt="">TVMate</button>
+<button role="tab" aria-selected="false" aria-controls="inst-ts" id="ong-ts"><img src="images/icone-tvstation.png" alt="">TV Station</button></div>
+    <div class="etape" role="tabpanel" id="inst-ak" aria-labelledby="ong-ak">
       <p class="besoin"><span class="fr">Téléphone Android 15 ou plus, avec Android Auto.</span><span class="en">Android 15 or later phone, with Android Auto.</span></p>
       <ol>
         <li><div><span class="fr">Sur le téléphone, téléchargez le fichier depuis la carte AutoKit, ouvrez-le et autorisez l'installation la première fois.</span><span class="en">On the phone, download the file from the AutoKit card, open it and allow the installation the first time.</span></div></li>
@@ -652,8 +1032,52 @@ adb shell pm enable com.google.android.tungsten.setupwraith</pre></div></li>
         <li><div><span class="fr">Sur le téléphone, l'icône AutoKit ouvre les Réglages et un navigateur, sans fermer AutoKit dans la voiture. Connectez-vous à vos sites depuis le téléphone : la connexion sert aussi dans Android Auto.</span><span class="en">On the phone, the AutoKit icon opens Settings and a browser, without closing AutoKit in the car. Sign in to your sites from the phone: the sign-in also works in Android Auto.</span></div></li>
       </ol>
     </div>
-  </div></div></div>
+<div class="etape" role="tabpanel" id="inst-tv" aria-labelledby="ong-tv" hidden>
+      <p class="besoin"><span class="fr">Google TV ou Chromecast avec Google TV. Aucun PC nécessaire pour l'essayer ; un PC est utile une seule fois pour en faire l'accueil.</span><span class="en">Google TV or Chromecast with Google TV. No PC needed to try it; a PC helps once, to make it your home screen.</span></p>
+      <ol>
+        <li><div><span class="fr">Sur la TV, installez l'appli Downloader depuis le Play Store, ouvrez-la et tapez le code <strong>3615698</strong> (ou l'adresse itkyp-apps.github.io), puis Télécharger sur la carte TV Launcher.</span><span class="en">On the TV, install the Downloader app from the Play Store, open it and type the code <strong>3615698</strong> (or the address itkyp-apps.github.io), then press Download on the TV Launcher card.</span></div></li>
+        <li><div><span class="fr">Autorisez Downloader à installer des applis quand la TV le demande, puis Installer. TV Launcher apparaît dans la liste des applis : vous pouvez déjà l'essayer. Il peut rester à côté de TV Launcher Lite.</span><span class="en">Allow Downloader to install apps when the TV asks, then Install. TV Launcher shows up in the app list: you can already try it. It can sit next to TV Launcher Lite.</span></div></li>
+        <li><div><span class="fr">Pour qu'il remplace l'accueil Google, désactivez l'accueil Google depuis un PC, en ADB (débogage activé dans les options pour les développeurs de la TV), puis choisissez « Bouton Accueil : TV Launcher » dans ses réglages et autorisez l'accessibilité :</span><span class="en">To make it replace the Google home screen, disable the Google home from a PC, using ADB (debugging enabled in the TV's developer options), then choose "Home button: TV Launcher" in its settings and allow accessibility:</span>
+<div class="cmd-wrap"><pre>adb shell pm disable-user --user 0 com.google.android.apps.tv.launcherx
+adb shell pm disable-user --user 0 com.google.android.tungsten.setupwraith</pre><button type="button" class="copy-btn"><span class="fr">Copier</span><span class="en">Copy</span></button></div></div></li>
+        <li><div><span class="fr">Pour la musique en cours, autorisez l'accès aux notifications quand l'appli le propose. L'accessibilité sert seulement au bouton Accueil et au menu Éteindre : rien de ce qui s'affiche n'est lu. Revenir à l'accueil Google :</span><span class="en">For the now-playing line, allow notification access when the app offers it. Accessibility is only used for the Home button and the power menu: nothing on screen is read. Go back to the Google home screen:</span>
+<div class="cmd-wrap"><pre>adb shell pm enable com.google.android.apps.tv.launcherx
+adb shell pm enable com.google.android.tungsten.setupwraith</pre><button type="button" class="copy-btn"><span class="fr">Copier</span><span class="en">Copy</span></button></div></div></li>
+      </ol>
+    </div>
+<div class="etape" role="tabpanel" id="inst-ll" aria-labelledby="ong-ll" hidden>
+      <p class="besoin"><span class="fr">Google TV ou Chromecast avec Google TV. Aucun PC nécessaire pour l'essayer ; un PC est utile une seule fois pour en faire l'accueil.</span><span class="en">Google TV or Chromecast with Google TV. No PC needed to try it; a PC helps once, to make it your home screen.</span></p>
+      <ol>
+        <li><div><span class="fr">Sur la TV, installez l'appli Downloader depuis le Play Store, ouvrez-la et tapez le code <strong>3615698</strong> (ou l'adresse itkyp-apps.github.io), puis Télécharger sur la carte TV Launcher Lite.</span><span class="en">On the TV, install the Downloader app from the Play Store, open it and type the code <strong>3615698</strong> (or the address itkyp-apps.github.io), then press Download on the TV Launcher Lite card.</span></div></li>
+        <li><div><span class="fr">Autorisez Downloader à installer des applis quand la TV le demande, puis Installer. TV Launcher Lite apparaît dans la liste des applis : vous pouvez déjà l'essayer. Il peut rester à côté de TV Launcher.</span><span class="en">Allow Downloader to install apps when the TV asks, then Install. TV Launcher Lite shows up in the app list: you can already try it. It can sit next to TV Launcher.</span></div></li>
+        <li><div><span class="fr">Pour qu'il remplace l'accueil Google, désactivez l'accueil Google depuis un PC, en ADB (débogage activé dans les options pour les développeurs de la TV), puis choisissez « Bouton Accueil : TV Launcher Lite » dans ses réglages et autorisez l'accessibilité :</span><span class="en">To make it replace the Google home screen, disable the Google home from a PC, using ADB (debugging enabled in the TV's developer options), then choose "Home button: TV Launcher Lite" in its settings and allow accessibility:</span>
+<div class="cmd-wrap"><pre>adb shell pm disable-user --user 0 com.google.android.apps.tv.launcherx
+adb shell pm disable-user --user 0 com.google.android.tungsten.setupwraith</pre><button type="button" class="copy-btn"><span class="fr">Copier</span><span class="en">Copy</span></button></div></div></li>
+        <li><div><span class="fr">Pour la musique en cours, autorisez l'accès aux notifications quand l'appli le propose. L'accessibilité sert seulement au bouton Accueil et au menu Éteindre : rien de ce qui s'affiche n'est lu. Revenir à l'accueil Google :</span><span class="en">For the now-playing line, allow notification access when the app offers it. Accessibility is only used for the Home button and the power menu: nothing on screen is read. Go back to the Google home screen:</span>
+<div class="cmd-wrap"><pre>adb shell pm enable com.google.android.apps.tv.launcherx
+adb shell pm enable com.google.android.tungsten.setupwraith</pre><button type="button" class="copy-btn"><span class="fr">Copier</span><span class="en">Copy</span></button></div></div></li>
+      </ol>
+    </div>
+<div class="etape" role="tabpanel" id="inst-tm" aria-labelledby="ong-tm" hidden>
+      <p class="besoin"><span class="fr">Téléphone Android 8 ou plus, sur le même réseau que le partage où sont vos films et séries. TV Launcher n'est pas nécessaire pour l'utiliser, mais c'est lui qui affiche les images et les fiches.</span><span class="en">Android 8 or later phone, on the same network as the share where your films and series are. TV Launcher is not required to use it, but it is what shows the images and info files.</span></p>
+      <ol>
+        <li><div><span class="fr">Sur le téléphone, téléchargez le fichier depuis la carte TVMate, ouvrez-le et autorisez l'installation la première fois.</span><span class="en">On the phone, download the file from the TVMate card, open it and allow the installation the first time.</span></div></li>
+        <li><div><span class="fr">Au premier lancement, choisissez votre serveur : TVMate cherche les appareils de votre réseau. Connectez-vous avec un compte ou en invité, puis choisissez le partage et les dossiers de vos films et de vos séries.</span><span class="en">On first launch, choose your server: TVMate looks for the devices on your network. Sign in with an account or as a guest, then choose the share and the folders of your films and series.</span></div></li>
+        <li><div><span class="fr">Saisissez votre clé TMDB. Elle est gratuite : elle se demande sur themoviedb.org, dans les réglages de votre compte, rubrique API. Elle reste dans le téléphone et n'est envoyée qu'à TMDB.</span><span class="en">Enter your TMDB key. It is free: request it on themoviedb.org, in your account settings, API section. It stays on the phone and is only sent to TMDB.</span></div></li>
+        <li><div><span class="fr">Un appui sur un film ou une série ouvre sa fiche ; le crayon permet de changer sa pochette, son fanart ou son NFO. L'icône de TV, en haut, ouvre les réglages de TV Launcher : ils ne s'appliquent pas instantanément, chaque TV les prend à son retour sur l'accueil.</span><span class="en">Tapping a film or series opens its details; the pencil lets you change its poster, fanart or NFO file. The TV icon at the top opens the TV Launcher settings: they are not applied instantly, each TV picks them up when it returns to the home screen.</span></div></li>
+      </ol>
+    </div>
+<div class="etape" role="tabpanel" id="inst-ts" aria-labelledby="ong-ts" hidden>
+      <p class="besoin"><span class="fr">Google TV ou Chromecast avec Google TV. Aucun PC nécessaire.</span><span class="en">Google TV or Chromecast with Google TV. No PC needed.</span></p>
+      <ol>
+        <li><div><span class="fr">Sur la TV, installez l'appli Downloader depuis le Play Store, ouvrez-la et tapez le code <strong>3615698</strong> (ou l'adresse itkyp-apps.github.io), puis Télécharger sur la carte TV Station.</span><span class="en">On the TV, install the Downloader app from the Play Store, open it and type the code <strong>3615698</strong> (or the address itkyp-apps.github.io), then press Download on the TV Station card.</span></div></li>
+        <li><div><span class="fr">Autorisez Downloader à installer des applis quand la TV le demande, puis Installer.</span><span class="en">Allow Downloader to install apps when the TV asks, then Install.</span></div></li>
+        <li><div><span class="fr">TV Station apparaît dans la liste des applis. Les chaînes de la liste incluse s'affichent tout de suite ; pour ajouter une liste, allez dans Réglages, Chaînes, Mes listes, et scannez le QR code avec votre téléphone.</span><span class="en">TV Station shows up in the app list. The channels of the included list appear straight away; to add a list, go to Settings, Channels, My lists, and scan the QR code with your phone.</span></div></li>
+      </ol>
+    </div>
   </section>
+  </div>
+  </div>
 </main>
 
 <footer>
@@ -668,11 +1092,8 @@ adb shell pm enable com.google.android.tungsten.setupwraith</pre></div></li>
 <script>
 
   // Langue : choix gardé dans le navigateur ; sinon celle du navigateur (français, ou anglais pour toutes les autres).
-  var TITRES = { fr: 'TV Launcher · accueil Google TV sans publicité', en: 'TV Launcher · ad-free Google TV home screen' };
-  var DESCRIPTIONS = {
-    fr: "TV Launcher : un launcher (lanceur) alternatif pour Google TV et Chromecast, sans publicité. Accueil, bibliothèque de films et séries, explorateur de fichiers, lecteur vidéo. Gratuit.",
-    en: "TV Launcher: an ad-free alternative launcher for Google TV and Chromecast. Home screen, film and series library, file explorer and video player. Free."
-  };
+  var TITRES = {"fr": "Applis Android Auto et Google TV · itKyp", "en": "Android Auto & Google TV apps · itKyp"};
+  var DESCRIPTIONS = {"fr": "Des applis Android gratuites et sans publicité pour Google TV, Android Auto et téléphone : AutoKit, TV Launcher, TV Launcher Lite, TVMate et TV Station.", "en": "Free Android apps without ads for Google TV, Android Auto and phones: AutoKit, TV Launcher, TV Launcher Lite, TVMate and TV Station."};
   function langue(l) {
     document.documentElement.lang = l;
     document.title = TITRES[l];
@@ -749,6 +1170,7 @@ adb shell pm enable com.google.android.tungsten.setupwraith</pre></div></li>
       });
       n.querySelectorAll('.num').forEach(function (x) { x.textContent = d.numero; });
       n.hidden = listeFr.length === 0;
+      carte.querySelector('.plus').hidden = n.hidden;
     });
   }
   fetch('https://api.github.com/repos/itKyp-apps/itkyp-apps.github.io/releases?per_page=100')
@@ -774,111 +1196,113 @@ adb shell pm enable com.google.android.tungsten.setupwraith</pre></div></li>
     });
   });
 
-  // Bandeau d'images : avance tout seul (de gauche à droite), s'arrête au survol, au toucher ou au clavier,
-  // et pendant que la page n'est pas à l'écran. Pas d'avance automatique si le visiteur a réduit les animations.
   var reduit = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var doux = reduit ? 'auto' : 'smooth';
+  var cartes = [].slice.call(document.querySelectorAll('article.carte'));
+  var liens = [].slice.call(document.querySelectorAll('.raccourcis a'));
+
+  // Captures : flèches, points, glissement et clavier.
   document.querySelectorAll('.car').forEach(function (car) {
-    var piste = car.querySelector('.piste'), vues = piste.children, n = vues.length, i = 0;
-    if (n < 2) return;
-    var points = car.querySelector('.points-car'), enPause = false, visible = true, fin = null;
+    var piste = car.querySelector('.piste'), n = piste.children.length, i = 0, fin = null;
+    var points = car.querySelector('.points-car');
     for (var k = 0; k < n; k++) (function (k) {
       var p = document.createElement('button');
       p.type = 'button';
       p.setAttribute('aria-label', (k + 1) + ' / ' + n);
-      p.addEventListener('click', function () { aller(k); });
+      p.addEventListener('click', function () { montrer(k); });
       points.appendChild(p);
     })(k);
-    function aller(k) {
-      i = (k + n) % n;
-      piste.scrollTo({ left: i * piste.clientWidth, behavior: reduit ? 'auto' : 'smooth' });
-      marquer();
-    }
-    function marquer() {
-      Array.prototype.forEach.call(points.children, function (p, k) { p.setAttribute('aria-current', k === i); });
-    }
+    function marquer() { [].forEach.call(points.children, function (p, k) { p.setAttribute('aria-current', k === i); }); }
+    function montrer(k) { i = (k + n) % n; piste.scrollTo({ left: i * piste.clientWidth, behavior: doux }); marquer(); }
     piste.addEventListener('scroll', function () {
       clearTimeout(fin);
-      fin = setTimeout(function () { i = Math.round(piste.scrollLeft / piste.clientWidth); marquer(); }, 80);
+      fin = setTimeout(function () { if (piste.clientWidth) { i = Math.round(piste.scrollLeft / piste.clientWidth); marquer(); } }, 80);
     });
-    car.querySelector('.fleche.g').addEventListener('click', function () { aller(i - 1); });
-    car.querySelector('.fleche.d').addEventListener('click', function () { aller(i + 1); });
+    car.querySelector('.fleche.g').addEventListener('click', function () { montrer(i - 1); });
+    car.querySelector('.fleche.d').addEventListener('click', function () { montrer(i + 1); });
     piste.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowLeft') { e.preventDefault(); aller(i - 1); }
-      if (e.key === 'ArrowRight') { e.preventDefault(); aller(i + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); montrer(i - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); montrer(i + 1); }
     });
-    ['mouseenter', 'focusin', 'touchstart', 'pointerdown'].forEach(function (ev) { car.addEventListener(ev, function () { enPause = true; }); });
-    ['mouseleave', 'focusout'].forEach(function (ev) { car.addEventListener(ev, function () { enPause = false; }); });
-    car.addEventListener('touchend', function () { setTimeout(function () { enPause = false; }, 4000); });
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }).observe(car);
-    if (!reduit) setInterval(function () { if (!enPause && visible && !document.hidden) aller(i + 1); }, +car.dataset.intervalle || 5000);
     marquer();
   });
 
-  // Cartes et blocs repliables : le détail glisse en s'ouvrant et se refermant (animation en CSS).
-  function estOuverte(c) { return c.classList.contains('ouverte'); }
-  function basculerCarte(c, ouvrir) {
-    var det = c.querySelector(':scope > .detail');
-    var o = ouvrir === undefined ? !estOuverte(c) : ouvrir;
-    if (!det || o === estOuverte(c)) return;
-    c.classList.toggle('ouverte', o);
-    det.inert = !o; // fermé : rien dedans ne reçoit le focus
-    ['.plus', '.infos', ':scope > .bloc-titre'].forEach(function (q) {
-      var b = c.querySelector(q);
-      if (b) b.setAttribute('aria-expanded', o);
+  // Nouveautés : le détail glisse sous la fiche.
+  cartes.forEach(function (c) {
+    var b = c.querySelector('.plus'), det = c.querySelector('.detail');
+    b.addEventListener('click', function () {
+      var o = c.classList.toggle('ouverte');
+      det.inert = !o;
+      b.setAttribute('aria-expanded', o);
+      if (o) setTimeout(function () { det.scrollIntoView({ behavior: doux, block: 'nearest' }); }, reduit ? 0 : 300);
     });
-  }
-  // À l'ouverture par un appui, la page défile doucement si le bas de la carte dépasse de l'écran.
-  function garderVisible(c) {
-    setTimeout(function () {
-      var r = c.getBoundingClientRect();
-      if (r.top < 0 || r.bottom > window.innerHeight) window.scrollTo({ top: window.scrollY + r.top - 12, behavior: reduit ? 'auto' : 'smooth' });
-    }, reduit ? 0 : 300);
-  }
-  function appui(c) {
-    var ouvrait = estOuverte(c);
-    basculerCarte(c);
-    if (!ouvrait) garderVisible(c);
-  }
-  document.querySelectorAll('.carte[data-app]').forEach(function (c) {
-    c.querySelector('.plus').addEventListener('click', function () { appui(c); });
-    var infos = c.querySelector('.infos');
-    infos.addEventListener('click', function () { appui(c); });
-    infos.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); appui(c); } });
   });
-  document.querySelectorAll('.bloc').forEach(function (c) {
-    c.querySelector('.bloc-titre').addEventListener('click', function () { appui(c); });
+
+  // Bouton de l'appli affichée, dans la colonne de gauche.
+  function ici() {
+    var choisie = null;
+    cartes.forEach(function (c) {
+      if (c.hidden) return;
+      if (!choisie || c.getBoundingClientRect().top < innerHeight * .4) choisie = c;
+    });
+    liens.forEach(function (a) { a.classList.toggle('ici', !!choisie && a.getAttribute('href') === '#' + choisie.id); });
+  }
+  addEventListener('scroll', ici, { passive: true });
+  addEventListener('resize', ici);
+
+  // Filtres : les fiches et les boutons de gauche suivent.
+  var filtres = [].slice.call(document.querySelectorAll('.filtres-header button'));
+  function filtrer(f) {
+    filtres.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filtre === f); });
+    cartes.forEach(function (c) {
+      c.hidden = f !== 'all' && c.dataset.cat.split(' ').indexOf(f) < 0;
+      liens.forEach(function (a) { if (a.getAttribute('href') === '#' + c.id) a.hidden = c.hidden; });
+    });
+    ici();
+  }
+  filtres.forEach(function (b) {
+    b.addEventListener('click', function () { filtrer(b.dataset.filtre); scrollTo({ top: 0, behavior: doux }); });
   });
-  // Liens vers une carte (#tvmate), vers le comparatif ou vers l'installation : le bloc s'ouvre et la page y va.
+
+  // Liens internes : une fiche masquée par le filtre réapparaît.
   function aller(cible, onglet) {
     var el = document.getElementById(cible);
     if (!el) return false;
-    if (el.matches('.carte')) basculerCarte(el, true);
-    if (onglet) { var b = document.getElementById(onglet); if (b) b.click(); }
-    el.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'start' });
+    if (el.hidden) filtrer('all');
+    if (onglet) document.getElementById(onglet).click();
+    el.scrollIntoView({ behavior: doux, block: 'start' });
     return true;
   }
   document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      var cible = a.dataset.ouvre || a.getAttribute('href').slice(1);
-      if (aller(cible, a.dataset.onglet)) e.preventDefault();
+    a.addEventListener('click', function (e) { if (aller(a.getAttribute('href').slice(1), a.dataset.onglet)) e.preventDefault(); });
+  });
+
+  // Boutons Copier : le code Downloader et les commandes.
+  function copier(texte) {
+    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(texte);
+    return Promise.reject();
+  }
+  document.querySelectorAll('.btn-mini, .copy-btn').forEach(function (b) {
+    var fr = b.querySelector('.fr'), en = b.querySelector('.en');
+    b.addEventListener('click', function () {
+      copier(b.dataset.copy || b.parentNode.querySelector('pre').textContent).then(function () {
+        fr.textContent = 'Copié'; en.textContent = 'Copied';
+        setTimeout(function () { fr.textContent = 'Copier'; en.textContent = 'Copy'; }, 1500);
+      }, function () {});
     });
   });
-  if (location.hash.length > 1) aller(location.hash.slice(1));
 
-  // Thème : le système au départ ; un clic sur le soleil ou la lune bascule, et le choix est retenu dans le navigateur.
-  function sombre() {
-    var t = document.documentElement.getAttribute('data-theme');
-    if (t) return t === 'dark';
-    return !!(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
-  }
+  // Thème : celui du système au départ, puis le choix du visiteur.
   document.getElementById('theme').addEventListener('click', function () {
-    var t = sombre() ? 'light' : 'dark';
+    var t = document.documentElement.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    t = t === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', t);
     try { localStorage.setItem('theme', t); } catch (e) {}
   });
 
   langue(choix);
-
+  ici();
+  if (location.hash.length > 1) aller(location.hash.slice(1));
 </script>
 </body>
 </html>
